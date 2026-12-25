@@ -2,13 +2,13 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **38** soru  
-100 Easy hedefi: **21/100**
+Toplam: **39** soru  
+100 Easy hedefi: **22/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
-| String | 9 |
+| String | 10 |
 | Hash Table | 2 |
 | Two Pointers | 2 |
 | Stack / Queue | 1 |
@@ -41,6 +41,7 @@ Toplam: **38** soru
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Array | [Python](448_FindAllNumbersDisappearedInAnArray.ipynb) | O(n) | O(1) |
 | 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium | Dynamic Programming | [Python](474_OnesAndZeroes.ipynb) | O(l * m * n) | O(m * n) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array | [Python](485_MaxConsecutiveOnes.ipynb) | O(n) | O(1) |
+| 520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | Easy | String | [Python](520_DetectCapital.ipynb) | O(n) | O(1) |
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Array | [Python](605_CanPlaceFlowers.ipynb) | O(n) | O(1) |
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | String | [Python](709_ToLowerCase.ipynb) | O(n) | O(n) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array | [Python](724_FindPivotIndex.ipynb) | O(n) | O(1) |
