@@ -1,6 +1,6 @@
 # 100 Easy
 
-47/100
+48/100
 
 ### Array (15/15)
 
@@ -59,11 +59,11 @@
 - [x] 88 Merge Sorted Array
 - [x] 680 Valid Palindrome II
 
-### Sliding Window (2/5)
+### Sliding Window (3/5)
 
 - [x] 1876 Substrings of Size Three with Distinct Characters
 - [x] 643 Maximum Average Subarray I
-- [ ] 1984 Minimum Difference Between Highest and Lowest of K Scores
+- [x] 1984 Minimum Difference Between Highest and Lowest of K Scores
 - [ ] 2379 Minimum Recolors to Get K Consecutive Black Blocks
 - [ ] 219 Contains Duplicate II
 
