@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **71** soru  
-100 Easy hedefi: **54/100**
+Toplam: **72** soru  
+100 Easy hedefi: **55/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -12,7 +12,7 @@ Toplam: **71** soru
 | Hash Table | 12 |
 | Two Pointers | 10 |
 | Sliding Window | 5 |
-| Stack / Queue | 5 |
+| Stack / Queue | 6 |
 | Linked List | 2 |
 | Binary Search | 2 |
 | Math | 1 |
@@ -73,6 +73,7 @@ Toplam: **71** soru
 | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Easy | Stack / Queue | [Python](844_BackspaceStringCompare.ipynb) | O(n + m) | O(n + m) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array | [Python](867_TransposeMatrix.ipynb) | O(m * n) | O(m * n) |
 | 896 | [Monotonic Array](https://leetcode.com/problems/monotonic-array/) | Easy | Array | [Python](896_MonotonicArray.ipynb) | O(n) | O(1) |
+| 933 | [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | Stack / Queue | [Python](933_NumberOfRecentCalls.ipynb) | O(1) amortized | O(n) |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Two Pointers | [Python](977_SquaresOfASortedArray.ipynb) | O(n) | O(n) |
 | 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | Easy | Stack / Queue | [Python](1047_RemoveAllAdjacentDuplicatesInString.ipynb) | O(n) | O(n) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [Python](1108_DefangingAnIPAddress.ipynb) | O(n) | O(n) |
