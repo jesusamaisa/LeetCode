@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **66** soru  
-100 Easy hedefi: **49/100**
+Toplam: **67** soru  
+100 Easy hedefi: **50/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -11,7 +11,7 @@ Toplam: **66** soru
 | String | 15 |
 | Hash Table | 12 |
 | Two Pointers | 10 |
-| Sliding Window | 4 |
+| Sliding Window | 5 |
 | Stack / Queue | 1 |
 | Linked List | 2 |
 | Binary Search | 2 |
@@ -42,6 +42,7 @@ Toplam: **66** soru
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array | [Python](169_MajorityElement.ipynb) | O(n) | O(1) |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table | [Python](205_IsomorphicStrings.ipynb) | O(n) | O(1) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash Table | [Python](217_ContainsDuplicate.ipynb) | O(n) | O(n) |
+| 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | Sliding Window | [Python](219_ContainsDuplicateII.ipynb) | O(n) | O(min(n, k)) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table | [Python](242_ValidAnagram.ipynb) | O(n) | O(1) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | [Python](283_MoveZeroes.ipynb) | O(n) | O(1) |
 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Hash Table | [Python](290_WordPattern.ipynb) | O(n) | O(n) |
