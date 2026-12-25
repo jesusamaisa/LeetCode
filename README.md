@@ -2,14 +2,14 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **53** soru  
-100 Easy hedefi: **36/100**
+Toplam: **54** soru  
+100 Easy hedefi: **37/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
 | String | 15 |
-| Hash Table | 11 |
+| Hash Table | 12 |
 | Two Pointers | 2 |
 | Stack / Queue | 1 |
 | Linked List | 2 |
@@ -44,6 +44,7 @@ Toplam: **53** soru
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Hash Table | [Python](349_IntersectionOfTwoArrays.ipynb) | O(n + m) | O(n) |
 | 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | Hash Table | [Python](383_RansomNote.ipynb) | O(n + m) | O(1) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Table | [Python](387_FirstUniqueCharacterInAString.ipynb) | O(n) | O(1) |
+| 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | Easy | Hash Table | [Python](409_LongestPalindrome.ipynb) | O(n) | O(1) |
 | 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Easy | Array | [Python](414_ThirdMaximumNumber.ipynb) | O(n) | O(1) |
 | 415 | [Add Strings](https://leetcode.com/problems/add-strings/) | Easy | String | [Python](415_AddStrings.ipynb) | O(max(n, m)) | O(max(n, m)) |
 | 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string/) | Easy | String | [Python](434_NumberOfSegmentsInAString.ipynb) | O(n) | O(1) |
