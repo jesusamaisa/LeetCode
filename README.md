@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **116** soru  
-100 Easy hedefi: **99/100**
+Toplam: **117** soru  
+100 Easy hedefi: **100/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -18,7 +18,7 @@ Toplam: **116** soru
 | Binary Tree | 10 |
 | Math | 8 |
 | Bit Manipulation | 5 |
-| Dynamic Programming | 5 |
+| Dynamic Programming | 6 |
 
 | No | Problem | Difficulty | Topic | Solution | Time | Space |
 |----|---------|------------|-------|----------|------|-------|
@@ -74,6 +74,7 @@ Toplam: **116** soru
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | [Python](283_MoveZeroes.ipynb) | O(n) | O(1) |
 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Hash Table | [Python](290_WordPattern.ipynb) | O(n) | O(n) |
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | Math | [Python](326_PowerOfThree.ipynb) | O(log n) | O(1) |
+| 338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | Dynamic Programming | [Python](338_CountingBits.ipynb) | O(n) | O(n) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers | [Python](344_ReverseString.ipynb) | O(n) | O(1) |
 | 345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Two Pointers | [Python](345_ReverseVowelsOfAString.ipynb) | O(n) | O(n) |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Hash Table | [Python](349_IntersectionOfTwoArrays.ipynb) | O(n + m) | O(n) |

@@ -1,6 +1,6 @@
 # 100 Easy
 
-99/100
+100/100
 
 ### Array (15/15)
 
@@ -130,10 +130,10 @@
 - [x] 461 Hamming Distance
 - [x] 268 Missing Number
 
-### Dynamic Programming (4/5)
+### Dynamic Programming (5/5)
 
 - [x] 509 Fibonacci Number
 - [x] 1137 N-th Tribonacci Number
 - [x] 70 Climbing Stairs
 - [x] 746 Min Cost Climbing Stairs
-- [ ] 338 Counting Bits
+- [x] 338 Counting Bits
