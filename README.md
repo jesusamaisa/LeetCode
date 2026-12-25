@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **102** soru  
-100 Easy hedefi: **85/100**
+Toplam: **103** soru  
+100 Easy hedefi: **86/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -16,7 +16,7 @@ Toplam: **102** soru
 | Linked List | 10 |
 | Binary Search | 9 |
 | Binary Tree | 10 |
-| Math | 3 |
+| Math | 4 |
 | Dynamic Programming | 1 |
 
 | No | Problem | Difficulty | Topic | Solution | Time | Space |
@@ -60,6 +60,7 @@ Toplam: **102** soru
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack / Queue | [Python](232_ImplementQueueUsingStacks.ipynb) | O(1) amortized | O(n) |
 | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | Linked List | [Python](234_PalindromeLinkedList.ipynb) | O(n) | O(1) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table | [Python](242_ValidAnagram.ipynb) | O(n) | O(1) |
+| 258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math | [Python](258_AddDigits.ipynb) | O(1) | O(1) |
 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search | [Python](278_FirstBadVersion.ipynb) | O(log n) | O(1) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | [Python](283_MoveZeroes.ipynb) | O(n) | O(1) |
 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Hash Table | [Python](290_WordPattern.ipynb) | O(n) | O(n) |
