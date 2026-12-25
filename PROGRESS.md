@@ -1,8 +1,8 @@
 # 100 Easy
 
-13/100
+14/100
 
-### Array (13/15)
+### Array (14/15)
 
 - [x] 1929 Concatenation of Array
 - [x] 1480 Running Sum of 1d Array
@@ -17,7 +17,7 @@
 - [x] 169 Majority Element
 - [x] 414 Third Maximum Number
 - [x] 448 Find All Numbers Disappeared in an Array
-- [ ] 605 Can Place Flowers
+- [x] 605 Can Place Flowers
 - [ ] 118 Pascal's Triangle
 
 ### String (0/12)

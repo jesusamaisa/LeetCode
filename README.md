@@ -2,12 +2,12 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **30** soru  
-100 Easy hedefi: **13/100**
+Toplam: **31** soru  
+100 Easy hedefi: **14/100**
 
 | Kategori | Soru |
 |----------|------|
-| Array | 16 |
+| Array | 17 |
 | String | 3 |
 | Hash Table | 2 |
 | Two Pointers | 2 |
@@ -39,6 +39,7 @@ Toplam: **30** soru
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Array | [Python](448_FindAllNumbersDisappearedInAnArray.ipynb) | O(n) | O(1) |
 | 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium | Dynamic Programming | [Python](474_OnesAndZeroes.ipynb) | O(l * m * n) | O(m * n) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array | [Python](485_MaxConsecutiveOnes.ipynb) | O(n) | O(1) |
+| 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Array | [Python](605_CanPlaceFlowers.ipynb) | O(n) | O(1) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array | [Python](724_FindPivotIndex.ipynb) | O(n) | O(1) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array | [Python](867_TransposeMatrix.ipynb) | O(m * n) | O(m * n) |
 | 896 | [Monotonic Array](https://leetcode.com/problems/monotonic-array/) | Easy | Array | [Python](896_MonotonicArray.ipynb) | O(n) | O(1) |
