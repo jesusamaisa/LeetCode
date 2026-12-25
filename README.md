@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **107** soru  
-100 Easy hedefi: **90/100**
+Toplam: **108** soru  
+100 Easy hedefi: **91/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -17,6 +17,7 @@ Toplam: **107** soru
 | Binary Search | 9 |
 | Binary Tree | 10 |
 | Math | 8 |
+| Bit Manipulation | 1 |
 | Dynamic Programming | 1 |
 
 | No | Problem | Difficulty | Topic | Solution | Time | Space |
@@ -47,6 +48,7 @@ Toplam: **107** soru
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array | [Python](118_PascalsTriangle.ipynb) | O(n^2) | O(n^2) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array | [Python](121_BestTimeToBuyAndSellStock.ipynb) | O(n) | O(1) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers | [Python](125_ValidPalindrome.ipynb) | O(n) | O(1) |
+| 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Bit Manipulation | [Python](136_SingleNumber.ipynb) | O(n) | O(1) |
 | 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Linked List | [Python](141_LinkedListCycle.ipynb) | O(n) | O(1) |
 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Easy | Linked List | [Python](160_IntersectionOfTwoLinkedLists.ipynb) | O(n + m) | O(1) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array | [Python](169_MajorityElement.ipynb) | O(n) | O(1) |
