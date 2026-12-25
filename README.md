@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **110** soru  
-100 Easy hedefi: **93/100**
+Toplam: **111** soru  
+100 Easy hedefi: **94/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -17,7 +17,7 @@ Toplam: **110** soru
 | Binary Search | 9 |
 | Binary Tree | 10 |
 | Math | 8 |
-| Bit Manipulation | 3 |
+| Bit Manipulation | 4 |
 | Dynamic Programming | 1 |
 
 | No | Problem | Difficulty | Topic | Solution | Time | Space |
@@ -88,6 +88,7 @@ Toplam: **110** soru
 | 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | Easy | Binary Search | [Python](441_ArrangingCoins.ipynb) | O(log n) | O(1) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Array | [Python](448_FindAllNumbersDisappearedInAnArray.ipynb) | O(n) | O(1) |
 | 459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | Easy | String | [Python](459_RepeatedSubstringPattern.ipynb) | O(n * sqrt(n)) | O(n) |
+| 461 | [Hamming Distance](https://leetcode.com/problems/hamming-distance/) | Easy | Bit Manipulation | [Python](461_HammingDistance.ipynb) | O(k) | O(1) |
 | 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium | Dynamic Programming | [Python](474_OnesAndZeroes.ipynb) | O(l * m * n) | O(m * n) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array | [Python](485_MaxConsecutiveOnes.ipynb) | O(n) | O(1) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Stack / Queue | [Python](496_NextGreaterElementI.ipynb) | O(n + m) | O(m) |
