@@ -1,6 +1,6 @@
 # 100 Easy
 
-88/100
+89/100
 
 ### Array (15/15)
 
@@ -112,14 +112,14 @@
 - [x] 543 Diameter of Binary Tree
 - [x] 110 Balanced Binary Tree
 
-### Math (5/7)
+### Math (6/7)
 
 - [x] 412 Fizz Buzz
 - [x] 1281 Subtract the Product and Sum of Digits of an Integer
 - [x] 258 Add Digits
 - [x] 326 Power of Three
 - [x] 263 Ugly Number
-- [ ] 171 Excel Sheet Column Number
+- [x] 171 Excel Sheet Column Number
 - [ ] 202 Happy Number
 
 ### Bit Manipulation (0/5)
