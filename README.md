@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **75** soru  
-100 Easy hedefi: **58/100**
+Toplam: **76** soru  
+100 Easy hedefi: **59/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -13,7 +13,7 @@ Toplam: **75** soru
 | Two Pointers | 10 |
 | Sliding Window | 5 |
 | Stack / Queue | 9 |
-| Linked List | 2 |
+| Linked List | 3 |
 | Binary Search | 2 |
 | Math | 1 |
 | Dynamic Programming | 1 |
@@ -75,6 +75,7 @@ Toplam: **75** soru
 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Easy | String | [Python](796_RotateString.ipynb) | O(n^2) | O(n) |
 | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Easy | Stack / Queue | [Python](844_BackspaceStringCompare.ipynb) | O(n + m) | O(n + m) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array | [Python](867_TransposeMatrix.ipynb) | O(m * n) | O(m * n) |
+| 876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | Easy | Linked List | [Python](876_MiddleOfTheLinkedList.ipynb) | O(n) | O(1) |
 | 896 | [Monotonic Array](https://leetcode.com/problems/monotonic-array/) | Easy | Array | [Python](896_MonotonicArray.ipynb) | O(n) | O(1) |
 | 933 | [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | Stack / Queue | [Python](933_NumberOfRecentCalls.ipynb) | O(1) amortized | O(n) |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Two Pointers | [Python](977_SquaresOfASortedArray.ipynb) | O(n) | O(n) |
