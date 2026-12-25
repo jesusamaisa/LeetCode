@@ -1,6 +1,6 @@
 # 100 Easy
 
-57/100
+58/100
 
 ### Array (15/15)
 
@@ -67,7 +67,7 @@
 - [x] 2379 Minimum Recolors to Get K Consecutive Black Blocks
 - [x] 219 Contains Duplicate II
 
-### Stack / Queue (7/8)
+### Stack / Queue (8/8)
 
 - [x] 682 Baseball Game
 - [x] 1614 Maximum Nesting Depth of the Parentheses
@@ -76,7 +76,7 @@
 - [x] 933 Number of Recent Calls
 - [x] 232 Implement Queue using Stacks
 - [x] 225 Implement Stack using Queues
-- [ ] 496 Next Greater Element I
+- [x] 496 Next Greater Element I
 
 ### Linked List (0/8)
 

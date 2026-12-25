@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **74** soru  
-100 Easy hedefi: **57/100**
+Toplam: **75** soru  
+100 Easy hedefi: **58/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -12,7 +12,7 @@ Toplam: **74** soru
 | Hash Table | 12 |
 | Two Pointers | 10 |
 | Sliding Window | 5 |
-| Stack / Queue | 8 |
+| Stack / Queue | 9 |
 | Linked List | 2 |
 | Binary Search | 2 |
 | Math | 1 |
@@ -62,6 +62,7 @@ Toplam: **74** soru
 | 459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | Easy | String | [Python](459_RepeatedSubstringPattern.ipynb) | O(n * sqrt(n)) | O(n) |
 | 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium | Dynamic Programming | [Python](474_OnesAndZeroes.ipynb) | O(l * m * n) | O(m * n) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array | [Python](485_MaxConsecutiveOnes.ipynb) | O(n) | O(1) |
+| 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Stack / Queue | [Python](496_NextGreaterElementI.ipynb) | O(n + m) | O(m) |
 | 520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | Easy | String | [Python](520_DetectCapital.ipynb) | O(n) | O(1) |
 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Easy | String | [Python](557_ReverseWordsInAStringIII.ipynb) | O(n) | O(n) |
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Array | [Python](605_CanPlaceFlowers.ipynb) | O(n) | O(1) |
