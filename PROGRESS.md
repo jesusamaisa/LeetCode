@@ -1,15 +1,15 @@
 # 100 Easy
 
-5/100
+6/100
 
-### Array (5/15)
+### Array (6/15)
 
 - [x] 1929 Concatenation of Array
 - [x] 1480 Running Sum of 1d Array
 - [x] 1431 Kids With the Greatest Number of Candies
 - [x] 1672 Richest Customer Wealth
 - [x] 485 Max Consecutive Ones
-- [ ] 1365 How Many Numbers Are Smaller Than the Current Number
+- [x] 1365 How Many Numbers Are Smaller Than the Current Number
 - [ ] 867 Transpose Matrix
 - [ ] 724 Find Pivot Index
 - [ ] 896 Monotonic Array
