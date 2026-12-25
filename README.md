@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **65** soru  
-100 Easy hedefi: **48/100**
+Toplam: **66** soru  
+100 Easy hedefi: **49/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -11,7 +11,7 @@ Toplam: **65** soru
 | String | 15 |
 | Hash Table | 12 |
 | Two Pointers | 10 |
-| Sliding Window | 3 |
+| Sliding Window | 4 |
 | Stack / Queue | 1 |
 | Linked List | 2 |
 | Binary Search | 2 |
@@ -83,5 +83,6 @@ Toplam: **65** soru
 | 1876 | [Substrings of Size Three with Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/) | Easy | Sliding Window | [Python](1876_SubstringsOfSizeThreeWithDistinctCharacters.ipynb) | O(n) | O(1) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Array | [Python](1929_ConcatenationOfArray.ipynb) | O(n) | O(n) |
 | 1984 | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | Easy | Sliding Window | [Python](1984_MinimumDifferenceBetweenHighestAndLowestOfKScores.ipynb) | O(n log n) | O(n) |
+| 2379 | [Minimum Recolors to Get K Consecutive Black Blocks](https://leetcode.com/problems/minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy | Sliding Window | [Python](2379_MinimumRecolorsToGetKConsecutiveBlackBlocks.ipynb) | O(n) | O(1) |
 | 2536 | [Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one/) | Medium | Array | [Python](2536_IncrementSubmatricesByOne.ipynb) | O(q + n^2) | O(n^2) |
 | 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](https://leetcode.com/problems/minimum-number-of-operations-to-make-all-array-elements-equal-to-1/) | Medium | Array | [Python](2654_MinimumNumberofOperationsToMakeAllArrayElementsEqualto1.ipynb) | O(n^2 * log(max)) | O(1) |
