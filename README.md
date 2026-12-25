@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **109** soru  
-100 Easy hedefi: **92/100**
+Toplam: **110** soru  
+100 Easy hedefi: **93/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -17,7 +17,7 @@ Toplam: **109** soru
 | Binary Search | 9 |
 | Binary Tree | 10 |
 | Math | 8 |
-| Bit Manipulation | 2 |
+| Bit Manipulation | 3 |
 | Dynamic Programming | 1 |
 
 | No | Problem | Difficulty | Topic | Solution | Time | Space |
@@ -62,6 +62,7 @@ Toplam: **109** soru
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | Sliding Window | [Python](219_ContainsDuplicateII.ipynb) | O(n) | O(min(n, k)) |
 | 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack / Queue | [Python](225_ImplementStackUsingQueues.ipynb) | push O(n), diğerleri O(1) | O(n) |
 | 226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Easy | Binary Tree | [Python](226_InvertBinaryTree.ipynb) | O(n) | O(h) |
+| 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | Bit Manipulation | [Python](231_PowerOfTwo.ipynb) | O(1) | O(1) |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack / Queue | [Python](232_ImplementQueueUsingStacks.ipynb) | O(1) amortized | O(n) |
 | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | Linked List | [Python](234_PalindromeLinkedList.ipynb) | O(n) | O(1) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table | [Python](242_ValidAnagram.ipynb) | O(n) | O(1) |
