@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **90** soru  
-100 Easy hedefi: **73/100**
+Toplam: **91** soru  
+100 Easy hedefi: **74/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -15,6 +15,7 @@ Toplam: **90** soru
 | Stack / Queue | 9 |
 | Linked List | 10 |
 | Binary Search | 9 |
+| Binary Tree | 1 |
 | Math | 1 |
 | Dynamic Programming | 1 |
 
@@ -37,6 +38,7 @@ Toplam: **90** soru
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Binary Search | [Python](69_Sqrt%28x%29.ipynb) | O(log n) | O(1) |
 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | Linked List | [Python](83_RemoveDuplicatesFromSortedList.ipynb) | O(n) | O(1) |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Two Pointers | [Python](88_MergeSortedArray.ipynb) | O(m + n) | O(1) |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Binary Tree | [Python](104_MaximumDepthOfBinaryTree.ipynb) | O(n) | O(h) |
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array | [Python](118_PascalsTriangle.ipynb) | O(n^2) | O(n^2) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array | [Python](121_BestTimeToBuyAndSellStock.ipynb) | O(n) | O(1) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers | [Python](125_ValidPalindrome.ipynb) | O(n) | O(1) |
