@@ -1,6 +1,6 @@
 # 100 Easy
 
-19/100
+20/100
 
 ### Array (15/15)
 
@@ -20,13 +20,13 @@
 - [x] 605 Can Place Flowers
 - [x] 118 Pascal's Triangle
 
-### String (4/12)
+### String (5/12)
 
 - [x] 709 To Lower Case
 - [x] 1108 Defanging an IP Address
 - [x] 1678 Goal Parser Interpretation
 - [x] 1221 Split a String in Balanced Strings
-- [ ] 1768 Merge Strings Alternately
+- [x] 1768 Merge Strings Alternately
 - [ ] 434 Number of Segments in a String
 - [ ] 520 Detect Capital
 - [ ] 557 Reverse Words in a String III
