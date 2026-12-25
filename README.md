@@ -2,14 +2,14 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **45** soru  
-100 Easy hedefi: **28/100**
+Toplam: **46** soru  
+100 Easy hedefi: **29/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
 | String | 15 |
-| Hash Table | 3 |
+| Hash Table | 4 |
 | Two Pointers | 2 |
 | Stack / Queue | 1 |
 | Linked List | 2 |
@@ -50,6 +50,7 @@ Toplam: **45** soru
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Array | [Python](605_CanPlaceFlowers.ipynb) | O(n) | O(1) |
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | String | [Python](709_ToLowerCase.ipynb) | O(n) | O(n) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array | [Python](724_FindPivotIndex.ipynb) | O(n) | O(1) |
+| 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Easy | Hash Table | [Python](771_JewelsAndStones.ipynb) | O(j + s) | O(j) |
 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Easy | String | [Python](796_RotateString.ipynb) | O(n^2) | O(n) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array | [Python](867_TransposeMatrix.ipynb) | O(m * n) | O(m * n) |
 | 896 | [Monotonic Array](https://leetcode.com/problems/monotonic-array/) | Easy | Array | [Python](896_MonotonicArray.ipynb) | O(n) | O(1) |
