@@ -2,13 +2,13 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **35** soru  
-100 Easy hedefi: **18/100**
+Toplam: **36** soru  
+100 Easy hedefi: **19/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
-| String | 6 |
+| String | 7 |
 | Hash Table | 2 |
 | Two Pointers | 2 |
 | Stack / Queue | 1 |
@@ -46,6 +46,7 @@ Toplam: **35** soru
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array | [Python](867_TransposeMatrix.ipynb) | O(m * n) | O(m * n) |
 | 896 | [Monotonic Array](https://leetcode.com/problems/monotonic-array/) | Easy | Array | [Python](896_MonotonicArray.ipynb) | O(n) | O(1) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [Python](1108_DefangingAnIPAddress.ipynb) | O(n) | O(n) |
+| 1221 | [Split a String in Balanced Strings](https://leetcode.com/problems/split-a-string-in-balanced-strings/) | Easy | String | [Python](1221_SplitAStringInBalancedStrings.ipynb) | O(n) | O(1) |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | Array | [Python](1365_HowManyNumbersAreSmallerThanTheCurrentNumber.ipynb) | O(n) | O(n) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | Array | [Python](1431_KidsWithTheGreatestNumberOfCandies.ipynb) | O(n) | O(n) |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Array | [Python](1480_RunningSumOf1dArray.ipynb) | O(n) | O(1) |
