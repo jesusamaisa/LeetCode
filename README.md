@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **100** soru  
-100 Easy hedefi: **83/100**
+Toplam: **101** soru  
+100 Easy hedefi: **84/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -16,7 +16,7 @@ Toplam: **100** soru
 | Linked List | 10 |
 | Binary Search | 9 |
 | Binary Tree | 10 |
-| Math | 1 |
+| Math | 2 |
 | Dynamic Programming | 1 |
 
 | No | Problem | Difficulty | Topic | Solution | Time | Space |
@@ -72,6 +72,7 @@ Toplam: **100** soru
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Table | [Python](387_FirstUniqueCharacterInAString.ipynb) | O(n) | O(1) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Two Pointers | [Python](392_IsSubsequence.ipynb) | O(n) | O(1) |
 | 409 | [Longest Palindrome](https://leetcode.com/problems/longest-palindrome/) | Easy | Hash Table | [Python](409_LongestPalindrome.ipynb) | O(n) | O(1) |
+| 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | Math | [Python](412_FizzBuzz.ipynb) | O(n) | O(n) |
 | 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Easy | Array | [Python](414_ThirdMaximumNumber.ipynb) | O(n) | O(1) |
 | 415 | [Add Strings](https://leetcode.com/problems/add-strings/) | Easy | String | [Python](415_AddStrings.ipynb) | O(max(n, m)) | O(max(n, m)) |
 | 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string/) | Easy | String | [Python](434_NumberOfSegmentsInAString.ipynb) | O(n) | O(1) |
