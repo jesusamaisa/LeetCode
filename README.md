@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **112** soru  
-100 Easy hedefi: **95/100**
+Toplam: **113** soru  
+100 Easy hedefi: **96/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -18,7 +18,7 @@ Toplam: **112** soru
 | Binary Tree | 10 |
 | Math | 8 |
 | Bit Manipulation | 5 |
-| Dynamic Programming | 1 |
+| Dynamic Programming | 2 |
 
 | No | Problem | Difficulty | Topic | Solution | Time | Space |
 |----|---------|------------|-------|----------|------|-------|
@@ -93,6 +93,7 @@ Toplam: **112** soru
 | 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium | Dynamic Programming | [Python](474_OnesAndZeroes.ipynb) | O(l * m * n) | O(m * n) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array | [Python](485_MaxConsecutiveOnes.ipynb) | O(n) | O(1) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Stack / Queue | [Python](496_NextGreaterElementI.ipynb) | O(n + m) | O(m) |
+| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Dynamic Programming | [Python](509_FibonacciNumber.ipynb) | O(n) | O(1) |
 | 520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | Easy | String | [Python](520_DetectCapital.ipynb) | O(n) | O(1) |
 | 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | Binary Tree | [Python](543_DiameterOfBinaryTree.ipynb) | O(n) | O(h) |
 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Easy | String | [Python](557_ReverseWordsInAStringIII.ipynb) | O(n) | O(n) |
