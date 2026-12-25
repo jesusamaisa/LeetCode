@@ -1,8 +1,8 @@
 # 100 Easy
 
-10/100
+11/100
 
-### Array (10/15)
+### Array (11/15)
 
 - [x] 1929 Concatenation of Array
 - [x] 1480 Running Sum of 1d Array
@@ -14,7 +14,7 @@
 - [x] 724 Find Pivot Index
 - [x] 896 Monotonic Array
 - [x] 121 Best Time to Buy and Sell Stock
-- [ ] 169 Majority Element
+- [x] 169 Majority Element
 - [ ] 414 Third Maximum Number
 - [ ] 448 Find All Numbers Disappeared in an Array
 - [ ] 605 Can Place Flowers
