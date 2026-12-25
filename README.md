@@ -2,13 +2,13 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **41** soru  
-100 Easy hedefi: **24/100**
+Toplam: **42** soru  
+100 Easy hedefi: **25/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
-| String | 12 |
+| String | 13 |
 | Hash Table | 2 |
 | Two Pointers | 2 |
 | Stack / Queue | 1 |
@@ -28,6 +28,7 @@ Toplam: **41** soru
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked List | [Python](21_MergeTwoSortedLists.ipynb) | O(n + m) | O(1) |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers | [Python](26_RemoveDuplicatesFromSortedArray.ipynb) | O(n) | O(1) |
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Two Pointers | [Python](27_RemoveElement.ipynb) | O(n) | O(1) |
+| 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | String | [Python](28_FindTheIndexOfTheFirstOccurrenceInAString.ipynb) | O(n * m) | O(m) |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Binary Search | [Python](35_SearchInsertPosition.ipynb) | O(log n) | O(1) |
 | 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | String | [Python](58_LengthOfLastWord.ipynb) | O(n) | O(n) |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array | [Python](66_PlusOne.ipynb) | O(n) | O(n) |
