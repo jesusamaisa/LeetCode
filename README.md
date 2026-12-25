@@ -1,0 +1,39 @@
+# LeetCode
+
+Python ile çözdüğüm LeetCode soruları.
+
+Toplam: **18** soru  
+100 Easy hedefi: **1/100**
+
+| Kategori | Soru |
+|----------|------|
+| Array | 4 |
+| String | 3 |
+| Hash Table | 2 |
+| Two Pointers | 2 |
+| Stack / Queue | 1 |
+| Linked List | 2 |
+| Binary Search | 2 |
+| Math | 1 |
+| Dynamic Programming | 1 |
+
+| No | Problem | Difficulty | Topic | Solution | Time | Space |
+|----|---------|------------|-------|----------|------|-------|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash Table | [Python](1_TwoSum.ipynb) | O(n) | O(n) |
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked List | [Python](2_AddTwoNumbers.ipynb) | O(max(n, m)) | O(max(n, m)) |
+| 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | [Python](9_Palindrome%20Number.ipynb) | O(log n) | O(log n) |
+| 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table | [Python](13_RomanToInteger.ipynb) | O(n) | O(1) |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | String | [Python](14_LongestCommonPrefix.ipynb) | O(n * m) | O(m) |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack / Queue | [Python](20_ValidParentheses.ipynb) | O(n) | O(n) |
+| 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked List | [Python](21_MergeTwoSortedLists.ipynb) | O(n + m) | O(1) |
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers | [Python](26_RemoveDuplicatesFromSortedArray.ipynb) | O(n) | O(1) |
+| 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Two Pointers | [Python](27_RemoveElement.ipynb) | O(n) | O(1) |
+| 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Binary Search | [Python](35_SearchInsertPosition.ipynb) | O(log n) | O(1) |
+| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | String | [Python](58_LengthOfLastWord.ipynb) | O(n) | O(n) |
+| 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array | [Python](66_PlusOne.ipynb) | O(n) | O(n) |
+| 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | Easy | String | [Python](67_AddBinary.ipynb) | O(max(n, m)) | O(max(n, m)) |
+| 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Binary Search | [Python](69_Sqrt%28x%29.ipynb) | O(log n) | O(1) |
+| 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium | Dynamic Programming | [Python](474_OnesAndZeroes.ipynb) | O(l * m * n) | O(m * n) |
+| 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Array | [Python](1929_ConcatenationOfArray.ipynb) | O(n) | O(n) |
+| 2536 | [Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one/) | Medium | Array | [Python](2536_IncrementSubmatricesByOne.ipynb) | O(q + n^2) | O(n^2) |
+| 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](https://leetcode.com/problems/minimum-number-of-operations-to-make-all-array-elements-equal-to-1/) | Medium | Array | [Python](2654_MinimumNumberofOperationsToMakeAllArrayElementsEqualto1.ipynb) | O(n^2 * log(max)) | O(1) |

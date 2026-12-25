@@ -1,0 +1,139 @@
+# 100 Easy
+
+1/100
+
+### Array (1/15)
+
+- [x] 1929 Concatenation of Array
+- [ ] 1480 Running Sum of 1d Array
+- [ ] 1431 Kids With the Greatest Number of Candies
+- [ ] 1672 Richest Customer Wealth
+- [ ] 485 Max Consecutive Ones
+- [ ] 1365 How Many Numbers Are Smaller Than the Current Number
+- [ ] 867 Transpose Matrix
+- [ ] 724 Find Pivot Index
+- [ ] 896 Monotonic Array
+- [ ] 121 Best Time to Buy and Sell Stock
+- [ ] 169 Majority Element
+- [ ] 414 Third Maximum Number
+- [ ] 448 Find All Numbers Disappeared in an Array
+- [ ] 605 Can Place Flowers
+- [ ] 118 Pascal's Triangle
+
+### String (0/12)
+
+- [ ] 709 To Lower Case
+- [ ] 1108 Defanging an IP Address
+- [ ] 1678 Goal Parser Interpretation
+- [ ] 1221 Split a String in Balanced Strings
+- [ ] 1768 Merge Strings Alternately
+- [ ] 434 Number of Segments in a String
+- [ ] 520 Detect Capital
+- [ ] 557 Reverse Words in a String III
+- [ ] 796 Rotate String
+- [ ] 28 Find the Index of the First Occurrence in a String
+- [ ] 415 Add Strings
+- [ ] 459 Repeated Substring Pattern
+
+### Hash Table (0/10)
+
+- [ ] 217 Contains Duplicate
+- [ ] 771 Jewels and Stones
+- [ ] 242 Valid Anagram
+- [ ] 383 Ransom Note
+- [ ] 387 First Unique Character in a String
+- [ ] 349 Intersection of Two Arrays
+- [ ] 1207 Unique Number of Occurrences
+- [ ] 205 Isomorphic Strings
+- [ ] 290 Word Pattern
+- [ ] 409 Longest Palindrome
+
+### Two Pointers (0/8)
+
+- [ ] 344 Reverse String
+- [ ] 125 Valid Palindrome
+- [ ] 283 Move Zeroes
+- [ ] 392 Is Subsequence
+- [ ] 345 Reverse Vowels of a String
+- [ ] 977 Squares of a Sorted Array
+- [ ] 88 Merge Sorted Array
+- [ ] 680 Valid Palindrome II
+
+### Sliding Window (0/5)
+
+- [ ] 1876 Substrings of Size Three with Distinct Characters
+- [ ] 643 Maximum Average Subarray I
+- [ ] 1984 Minimum Difference Between Highest and Lowest of K Scores
+- [ ] 2379 Minimum Recolors to Get K Consecutive Black Blocks
+- [ ] 219 Contains Duplicate II
+
+### Stack / Queue (0/8)
+
+- [ ] 682 Baseball Game
+- [ ] 1614 Maximum Nesting Depth of the Parentheses
+- [ ] 1047 Remove All Adjacent Duplicates In String
+- [ ] 844 Backspace String Compare
+- [ ] 933 Number of Recent Calls
+- [ ] 232 Implement Queue using Stacks
+- [ ] 225 Implement Stack using Queues
+- [ ] 496 Next Greater Element I
+
+### Linked List (0/8)
+
+- [ ] 876 Middle of the Linked List
+- [ ] 1290 Convert Binary Number in a Linked List to Integer
+- [ ] 206 Reverse Linked List
+- [ ] 83 Remove Duplicates from Sorted List
+- [ ] 203 Remove Linked List Elements
+- [ ] 141 Linked List Cycle
+- [ ] 160 Intersection of Two Linked Lists
+- [ ] 234 Palindrome Linked List
+
+### Binary Search (0/7)
+
+- [ ] 704 Binary Search
+- [ ] 374 Guess Number Higher or Lower
+- [ ] 278 First Bad Version
+- [ ] 367 Valid Perfect Square
+- [ ] 441 Arranging Coins
+- [ ] 744 Find Smallest Letter Greater Than Target
+- [ ] 1539 Kth Missing Positive Number
+
+### Binary Tree (0/10)
+
+- [ ] 104 Maximum Depth of Binary Tree
+- [ ] 226 Invert Binary Tree
+- [ ] 100 Same Tree
+- [ ] 94 Binary Tree Inorder Traversal
+- [ ] 700 Search in a Binary Search Tree
+- [ ] 101 Symmetric Tree
+- [ ] 112 Path Sum
+- [ ] 637 Average of Levels in Binary Tree
+- [ ] 543 Diameter of Binary Tree
+- [ ] 110 Balanced Binary Tree
+
+### Math (0/7)
+
+- [ ] 412 Fizz Buzz
+- [ ] 1281 Subtract the Product and Sum of Digits of an Integer
+- [ ] 258 Add Digits
+- [ ] 326 Power of Three
+- [ ] 263 Ugly Number
+- [ ] 171 Excel Sheet Column Number
+- [ ] 202 Happy Number
+
+### Bit Manipulation (0/5)
+
+- [ ] 136 Single Number
+- [ ] 191 Number of 1 Bits
+- [ ] 231 Power of Two
+- [ ] 461 Hamming Distance
+- [ ] 268 Missing Number
+
+### Dynamic Programming (0/5)
+
+- [ ] 509 Fibonacci Number
+- [ ] 1137 N-th Tribonacci Number
+- [ ] 70 Climbing Stairs
+- [ ] 746 Min Cost Climbing Stairs
+- [ ] 338 Counting Bits
