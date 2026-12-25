@@ -1,6 +1,6 @@
 # 100 Easy
 
-50/100
+51/100
 
 ### Array (15/15)
 
@@ -67,9 +67,9 @@
 - [x] 2379 Minimum Recolors to Get K Consecutive Black Blocks
 - [x] 219 Contains Duplicate II
 
-### Stack / Queue (0/8)
+### Stack / Queue (1/8)
 
-- [ ] 682 Baseball Game
+- [x] 682 Baseball Game
 - [ ] 1614 Maximum Nesting Depth of the Parentheses
 - [ ] 1047 Remove All Adjacent Duplicates In String
 - [ ] 844 Backspace String Compare
