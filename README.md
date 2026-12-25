@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **88** soru  
-100 Easy hedefi: **71/100**
+Toplam: **89** soru  
+100 Easy hedefi: **72/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -14,7 +14,7 @@ Toplam: **88** soru
 | Sliding Window | 5 |
 | Stack / Queue | 9 |
 | Linked List | 10 |
-| Binary Search | 7 |
+| Binary Search | 8 |
 | Math | 1 |
 | Dynamic Programming | 1 |
 
@@ -82,6 +82,7 @@ Toplam: **88** soru
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Binary Search | [Python](704_BinarySearch.ipynb) | O(log n) | O(1) |
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | String | [Python](709_ToLowerCase.ipynb) | O(n) | O(n) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array | [Python](724_FindPivotIndex.ipynb) | O(n) | O(1) |
+| 744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Easy | Binary Search | [Python](744_FindSmallestLetterGreaterThanTarget.ipynb) | O(log n) | O(1) |
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Easy | Hash Table | [Python](771_JewelsAndStones.ipynb) | O(j + s) | O(j) |
 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Easy | String | [Python](796_RotateString.ipynb) | O(n^2) | O(n) |
 | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Easy | Stack / Queue | [Python](844_BackspaceStringCompare.ipynb) | O(n + m) | O(n + m) |
