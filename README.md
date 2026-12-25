@@ -2,14 +2,14 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **52** soru  
-100 Easy hedefi: **35/100**
+Toplam: **53** soru  
+100 Easy hedefi: **36/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
 | String | 15 |
-| Hash Table | 10 |
+| Hash Table | 11 |
 | Two Pointers | 2 |
 | Stack / Queue | 1 |
 | Linked List | 2 |
@@ -40,6 +40,7 @@ Toplam: **52** soru
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table | [Python](205_IsomorphicStrings.ipynb) | O(n) | O(1) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash Table | [Python](217_ContainsDuplicate.ipynb) | O(n) | O(n) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table | [Python](242_ValidAnagram.ipynb) | O(n) | O(1) |
+| 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Hash Table | [Python](290_WordPattern.ipynb) | O(n) | O(n) |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Hash Table | [Python](349_IntersectionOfTwoArrays.ipynb) | O(n + m) | O(n) |
 | 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | Hash Table | [Python](383_RansomNote.ipynb) | O(n + m) | O(1) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Table | [Python](387_FirstUniqueCharacterInAString.ipynb) | O(n) | O(1) |

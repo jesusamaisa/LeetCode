@@ -1,6 +1,6 @@
 # 100 Easy
 
-35/100
+36/100
 
 ### Array (15/15)
 
@@ -35,7 +35,7 @@
 - [x] 415 Add Strings
 - [x] 459 Repeated Substring Pattern
 
-### Hash Table (8/10)
+### Hash Table (9/10)
 
 - [x] 217 Contains Duplicate
 - [x] 771 Jewels and Stones
@@ -45,7 +45,7 @@
 - [x] 349 Intersection of Two Arrays
 - [x] 1207 Unique Number of Occurrences
 - [x] 205 Isomorphic Strings
-- [ ] 290 Word Pattern
+- [x] 290 Word Pattern
 - [ ] 409 Longest Palindrome
 
 ### Two Pointers (0/8)
