@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **69** soru  
-100 Easy hedefi: **52/100**
+Toplam: **70** soru  
+100 Easy hedefi: **53/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -12,7 +12,7 @@ Toplam: **69** soru
 | Hash Table | 12 |
 | Two Pointers | 10 |
 | Sliding Window | 5 |
-| Stack / Queue | 3 |
+| Stack / Queue | 4 |
 | Linked List | 2 |
 | Binary Search | 2 |
 | Math | 1 |
@@ -73,6 +73,7 @@ Toplam: **69** soru
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array | [Python](867_TransposeMatrix.ipynb) | O(m * n) | O(m * n) |
 | 896 | [Monotonic Array](https://leetcode.com/problems/monotonic-array/) | Easy | Array | [Python](896_MonotonicArray.ipynb) | O(n) | O(1) |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Two Pointers | [Python](977_SquaresOfASortedArray.ipynb) | O(n) | O(n) |
+| 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | Easy | Stack / Queue | [Python](1047_RemoveAllAdjacentDuplicatesInString.ipynb) | O(n) | O(n) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [Python](1108_DefangingAnIPAddress.ipynb) | O(n) | O(n) |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Easy | Hash Table | [Python](1207_UniqueNumberOfOccurrences.ipynb) | O(n) | O(n) |
 | 1221 | [Split a String in Balanced Strings](https://leetcode.com/problems/split-a-string-in-balanced-strings/) | Easy | String | [Python](1221_SplitAStringInBalancedStrings.ipynb) | O(n) | O(1) |

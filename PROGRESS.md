@@ -1,6 +1,6 @@
 # 100 Easy
 
-52/100
+53/100
 
 ### Array (15/15)
 
@@ -67,11 +67,11 @@
 - [x] 2379 Minimum Recolors to Get K Consecutive Black Blocks
 - [x] 219 Contains Duplicate II
 
-### Stack / Queue (2/8)
+### Stack / Queue (3/8)
 
 - [x] 682 Baseball Game
 - [x] 1614 Maximum Nesting Depth of the Parentheses
-- [ ] 1047 Remove All Adjacent Duplicates In String
+- [x] 1047 Remove All Adjacent Duplicates In String
 - [ ] 844 Backspace String Compare
 - [ ] 933 Number of Recent Calls
 - [ ] 232 Implement Queue using Stacks
