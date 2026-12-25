@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **115** soru  
-100 Easy hedefi: **98/100**
+Toplam: **116** soru  
+100 Easy hedefi: **99/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -18,7 +18,7 @@ Toplam: **115** soru
 | Binary Tree | 10 |
 | Math | 8 |
 | Bit Manipulation | 5 |
-| Dynamic Programming | 4 |
+| Dynamic Programming | 5 |
 
 | No | Problem | Difficulty | Topic | Solution | Time | Space |
 |----|---------|------------|-------|----------|------|-------|
@@ -108,6 +108,7 @@ Toplam: **115** soru
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | String | [Python](709_ToLowerCase.ipynb) | O(n) | O(n) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array | [Python](724_FindPivotIndex.ipynb) | O(n) | O(1) |
 | 744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Easy | Binary Search | [Python](744_FindSmallestLetterGreaterThanTarget.ipynb) | O(log n) | O(1) |
+| 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy | Dynamic Programming | [Python](746_MinCostClimbingStairs.ipynb) | O(n) | O(1) |
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Easy | Hash Table | [Python](771_JewelsAndStones.ipynb) | O(j + s) | O(j) |
 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Easy | String | [Python](796_RotateString.ipynb) | O(n^2) | O(n) |
 | 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Easy | Stack / Queue | [Python](844_BackspaceStringCompare.ipynb) | O(n + m) | O(n + m) |
