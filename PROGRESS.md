@@ -1,6 +1,6 @@
 # 100 Easy
 
-66/100
+67/100
 
 ### Array (15/15)
 
@@ -89,9 +89,9 @@
 - [x] 160 Intersection of Two Linked Lists
 - [x] 234 Palindrome Linked List
 
-### Binary Search (0/7)
+### Binary Search (1/7)
 
-- [ ] 704 Binary Search
+- [x] 704 Binary Search
 - [ ] 374 Guess Number Higher or Lower
 - [ ] 278 First Bad Version
 - [ ] 367 Valid Perfect Square

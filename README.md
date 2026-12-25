@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **83** soru  
-100 Easy hedefi: **66/100**
+Toplam: **84** soru  
+100 Easy hedefi: **67/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -14,7 +14,7 @@ Toplam: **83** soru
 | Sliding Window | 5 |
 | Stack / Queue | 9 |
 | Linked List | 10 |
-| Binary Search | 2 |
+| Binary Search | 3 |
 | Math | 1 |
 | Dynamic Programming | 1 |
 
@@ -75,6 +75,7 @@ Toplam: **83** soru
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Sliding Window | [Python](643_MaximumAverageSubarrayI.ipynb) | O(n) | O(1) |
 | 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | Two Pointers | [Python](680_ValidPalindromeII.ipynb) | O(n) | O(1) |
 | 682 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Stack / Queue | [Python](682_BaseballGame.ipynb) | O(n) | O(n) |
+| 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Binary Search | [Python](704_BinarySearch.ipynb) | O(log n) | O(1) |
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | String | [Python](709_ToLowerCase.ipynb) | O(n) | O(n) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array | [Python](724_FindPivotIndex.ipynb) | O(n) | O(1) |
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Easy | Hash Table | [Python](771_JewelsAndStones.ipynb) | O(j + s) | O(j) |
