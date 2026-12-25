@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **84** soru  
-100 Easy hedefi: **67/100**
+Toplam: **85** soru  
+100 Easy hedefi: **68/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -14,7 +14,7 @@ Toplam: **84** soru
 | Sliding Window | 5 |
 | Stack / Queue | 9 |
 | Linked List | 10 |
-| Binary Search | 3 |
+| Binary Search | 4 |
 | Math | 1 |
 | Dynamic Programming | 1 |
 
@@ -57,6 +57,7 @@ Toplam: **84** soru
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers | [Python](344_ReverseString.ipynb) | O(n) | O(1) |
 | 345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Two Pointers | [Python](345_ReverseVowelsOfAString.ipynb) | O(n) | O(n) |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Hash Table | [Python](349_IntersectionOfTwoArrays.ipynb) | O(n + m) | O(n) |
+| 374 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | Easy | Binary Search | [Python](374_GuessNumberHigherOrLower.ipynb) | O(log n) | O(1) |
 | 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | Hash Table | [Python](383_RansomNote.ipynb) | O(n + m) | O(1) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Table | [Python](387_FirstUniqueCharacterInAString.ipynb) | O(n) | O(1) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Two Pointers | [Python](392_IsSubsequence.ipynb) | O(n) | O(1) |
