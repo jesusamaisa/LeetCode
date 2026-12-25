@@ -2,15 +2,15 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **55** soru  
-100 Easy hedefi: **38/100**
+Toplam: **56** soru  
+100 Easy hedefi: **39/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
 | String | 15 |
 | Hash Table | 12 |
-| Two Pointers | 3 |
+| Two Pointers | 4 |
 | Stack / Queue | 1 |
 | Linked List | 2 |
 | Binary Search | 2 |
@@ -36,6 +36,7 @@ Toplam: **55** soru
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Binary Search | [Python](69_Sqrt%28x%29.ipynb) | O(log n) | O(1) |
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array | [Python](118_PascalsTriangle.ipynb) | O(n^2) | O(n^2) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array | [Python](121_BestTimeToBuyAndSellStock.ipynb) | O(n) | O(1) |
+| 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers | [Python](125_ValidPalindrome.ipynb) | O(n) | O(1) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array | [Python](169_MajorityElement.ipynb) | O(n) | O(1) |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table | [Python](205_IsomorphicStrings.ipynb) | O(n) | O(1) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash Table | [Python](217_ContainsDuplicate.ipynb) | O(n) | O(n) |
