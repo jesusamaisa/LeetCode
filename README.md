@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **89** soru  
-100 Easy hedefi: **72/100**
+Toplam: **90** soru  
+100 Easy hedefi: **73/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -14,7 +14,7 @@ Toplam: **89** soru
 | Sliding Window | 5 |
 | Stack / Queue | 9 |
 | Linked List | 10 |
-| Binary Search | 8 |
+| Binary Search | 9 |
 | Math | 1 |
 | Dynamic Programming | 1 |
 
@@ -99,6 +99,7 @@ Toplam: **89** soru
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | Array | [Python](1365_HowManyNumbersAreSmallerThanTheCurrentNumber.ipynb) | O(n) | O(n) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | Array | [Python](1431_KidsWithTheGreatestNumberOfCandies.ipynb) | O(n) | O(n) |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Array | [Python](1480_RunningSumOf1dArray.ipynb) | O(n) | O(1) |
+| 1539 | [Kth Missing Positive Number](https://leetcode.com/problems/kth-missing-positive-number/) | Easy | Binary Search | [Python](1539_KthMissingPositiveNumber.ipynb) | O(log n) | O(1) |
 | 1614 | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | Easy | Stack / Queue | [Python](1614_MaximumNestingDepthOfTheParentheses.ipynb) | O(n) | O(1) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | Array | [Python](1672_RichestCustomerWealth.ipynb) | O(m * n) | O(1) |
 | 1678 | [Goal Parser Interpretation](https://leetcode.com/problems/goal-parser-interpretation/) | Easy | String | [Python](1678_GoalParserInterpretation.ipynb) | O(n) | O(n) |

@@ -1,6 +1,6 @@
 # 100 Easy
 
-72/100
+73/100
 
 ### Array (15/15)
 
@@ -89,7 +89,7 @@
 - [x] 160 Intersection of Two Linked Lists
 - [x] 234 Palindrome Linked List
 
-### Binary Search (6/7)
+### Binary Search (7/7)
 
 - [x] 704 Binary Search
 - [x] 374 Guess Number Higher or Lower
@@ -97,7 +97,7 @@
 - [x] 367 Valid Perfect Square
 - [x] 441 Arranging Coins
 - [x] 744 Find Smallest Letter Greater Than Target
-- [ ] 1539 Kth Missing Positive Number
+- [x] 1539 Kth Missing Positive Number
 
 ### Binary Tree (0/10)
 
