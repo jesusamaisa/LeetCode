@@ -2,14 +2,14 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **44** soru  
-100 Easy hedefi: **27/100**
+Toplam: **45** soru  
+100 Easy hedefi: **28/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
 | String | 15 |
-| Hash Table | 2 |
+| Hash Table | 3 |
 | Two Pointers | 2 |
 | Stack / Queue | 1 |
 | Linked List | 2 |
@@ -37,6 +37,7 @@ Toplam: **44** soru
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array | [Python](118_PascalsTriangle.ipynb) | O(n^2) | O(n^2) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array | [Python](121_BestTimeToBuyAndSellStock.ipynb) | O(n) | O(1) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array | [Python](169_MajorityElement.ipynb) | O(n) | O(1) |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash Table | [Python](217_ContainsDuplicate.ipynb) | O(n) | O(n) |
 | 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Easy | Array | [Python](414_ThirdMaximumNumber.ipynb) | O(n) | O(1) |
 | 415 | [Add Strings](https://leetcode.com/problems/add-strings/) | Easy | String | [Python](415_AddStrings.ipynb) | O(max(n, m)) | O(max(n, m)) |
 | 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string/) | Easy | String | [Python](434_NumberOfSegmentsInAString.ipynb) | O(n) | O(1) |
