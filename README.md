@@ -2,13 +2,13 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **40** soru  
-100 Easy hedefi: **23/100**
+Toplam: **41** soru  
+100 Easy hedefi: **24/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
-| String | 11 |
+| String | 12 |
 | Hash Table | 2 |
 | Two Pointers | 2 |
 | Stack / Queue | 1 |
@@ -46,6 +46,7 @@ Toplam: **40** soru
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Array | [Python](605_CanPlaceFlowers.ipynb) | O(n) | O(1) |
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | String | [Python](709_ToLowerCase.ipynb) | O(n) | O(n) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array | [Python](724_FindPivotIndex.ipynb) | O(n) | O(1) |
+| 796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Easy | String | [Python](796_RotateString.ipynb) | O(n^2) | O(n) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array | [Python](867_TransposeMatrix.ipynb) | O(m * n) | O(m * n) |
 | 896 | [Monotonic Array](https://leetcode.com/problems/monotonic-array/) | Easy | Array | [Python](896_MonotonicArray.ipynb) | O(n) | O(1) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [Python](1108_DefangingAnIPAddress.ipynb) | O(n) | O(n) |
