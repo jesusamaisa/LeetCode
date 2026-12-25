@@ -2,15 +2,15 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **61** soru  
-100 Easy hedefi: **44/100**
+Toplam: **62** soru  
+100 Easy hedefi: **45/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
 | String | 15 |
 | Hash Table | 12 |
-| Two Pointers | 9 |
+| Two Pointers | 10 |
 | Stack / Queue | 1 |
 | Linked List | 2 |
 | Binary Search | 2 |
@@ -61,6 +61,7 @@ Toplam: **61** soru
 | 520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | Easy | String | [Python](520_DetectCapital.ipynb) | O(n) | O(1) |
 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Easy | String | [Python](557_ReverseWordsInAStringIII.ipynb) | O(n) | O(n) |
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Array | [Python](605_CanPlaceFlowers.ipynb) | O(n) | O(1) |
+| 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | Two Pointers | [Python](680_ValidPalindromeII.ipynb) | O(n) | O(1) |
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | String | [Python](709_ToLowerCase.ipynb) | O(n) | O(n) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array | [Python](724_FindPivotIndex.ipynb) | O(n) | O(1) |
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Easy | Hash Table | [Python](771_JewelsAndStones.ipynb) | O(j + s) | O(j) |
