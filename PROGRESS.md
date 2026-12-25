@@ -1,11 +1,11 @@
 # 100 Easy
 
-1/100
+2/100
 
-### Array (1/15)
+### Array (2/15)
 
 - [x] 1929 Concatenation of Array
-- [ ] 1480 Running Sum of 1d Array
+- [x] 1480 Running Sum of 1d Array
 - [ ] 1431 Kids With the Greatest Number of Candies
 - [ ] 1672 Richest Customer Wealth
 - [ ] 485 Max Consecutive Ones
