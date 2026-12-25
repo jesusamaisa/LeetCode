@@ -1,6 +1,6 @@
 # 100 Easy
 
-94/100
+95/100
 
 ### Array (15/15)
 
@@ -122,13 +122,13 @@
 - [x] 171 Excel Sheet Column Number
 - [x] 202 Happy Number
 
-### Bit Manipulation (4/5)
+### Bit Manipulation (5/5)
 
 - [x] 136 Single Number
 - [x] 191 Number of 1 Bits
 - [x] 231 Power of Two
 - [x] 461 Hamming Distance
-- [ ] 268 Missing Number
+- [x] 268 Missing Number
 
 ### Dynamic Programming (0/5)
 

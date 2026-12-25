@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **111** soru  
-100 Easy hedefi: **94/100**
+Toplam: **112** soru  
+100 Easy hedefi: **95/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -17,7 +17,7 @@ Toplam: **111** soru
 | Binary Search | 9 |
 | Binary Tree | 10 |
 | Math | 8 |
-| Bit Manipulation | 4 |
+| Bit Manipulation | 5 |
 | Dynamic Programming | 1 |
 
 | No | Problem | Difficulty | Topic | Solution | Time | Space |
@@ -68,6 +68,7 @@ Toplam: **111** soru
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table | [Python](242_ValidAnagram.ipynb) | O(n) | O(1) |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math | [Python](258_AddDigits.ipynb) | O(1) | O(1) |
 | 263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | Math | [Python](263_UglyNumber.ipynb) | O(log n) | O(1) |
+| 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Bit Manipulation | [Python](268_MissingNumber.ipynb) | O(n) | O(1) |
 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | Binary Search | [Python](278_FirstBadVersion.ipynb) | O(log n) | O(1) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | [Python](283_MoveZeroes.ipynb) | O(n) | O(1) |
 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Hash Table | [Python](290_WordPattern.ipynb) | O(n) | O(n) |
