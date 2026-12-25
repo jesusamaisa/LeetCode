@@ -2,14 +2,14 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **51** soru  
-100 Easy hedefi: **34/100**
+Toplam: **52** soru  
+100 Easy hedefi: **35/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
 | String | 15 |
-| Hash Table | 9 |
+| Hash Table | 10 |
 | Two Pointers | 2 |
 | Stack / Queue | 1 |
 | Linked List | 2 |
@@ -37,6 +37,7 @@ Toplam: **51** soru
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array | [Python](118_PascalsTriangle.ipynb) | O(n^2) | O(n^2) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array | [Python](121_BestTimeToBuyAndSellStock.ipynb) | O(n) | O(1) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array | [Python](169_MajorityElement.ipynb) | O(n) | O(1) |
+| 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table | [Python](205_IsomorphicStrings.ipynb) | O(n) | O(1) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash Table | [Python](217_ContainsDuplicate.ipynb) | O(n) | O(n) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table | [Python](242_ValidAnagram.ipynb) | O(n) | O(1) |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Hash Table | [Python](349_IntersectionOfTwoArrays.ipynb) | O(n + m) | O(n) |
