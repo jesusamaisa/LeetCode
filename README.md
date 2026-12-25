@@ -2,15 +2,15 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **58** soru  
-100 Easy hedefi: **41/100**
+Toplam: **59** soru  
+100 Easy hedefi: **42/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
 | String | 15 |
 | Hash Table | 12 |
-| Two Pointers | 6 |
+| Two Pointers | 7 |
 | Stack / Queue | 1 |
 | Linked List | 2 |
 | Binary Search | 2 |
@@ -44,6 +44,7 @@ Toplam: **58** soru
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | [Python](283_MoveZeroes.ipynb) | O(n) | O(1) |
 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Hash Table | [Python](290_WordPattern.ipynb) | O(n) | O(n) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers | [Python](344_ReverseString.ipynb) | O(n) | O(1) |
+| 345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Two Pointers | [Python](345_ReverseVowelsOfAString.ipynb) | O(n) | O(n) |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Hash Table | [Python](349_IntersectionOfTwoArrays.ipynb) | O(n + m) | O(n) |
 | 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | Easy | Hash Table | [Python](383_RansomNote.ipynb) | O(n + m) | O(1) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Hash Table | [Python](387_FirstUniqueCharacterInAString.ipynb) | O(n) | O(1) |
