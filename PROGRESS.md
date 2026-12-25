@@ -1,6 +1,6 @@
 # 100 Easy
 
-78/100
+79/100
 
 ### Array (15/15)
 
@@ -99,14 +99,14 @@
 - [x] 744 Find Smallest Letter Greater Than Target
 - [x] 1539 Kth Missing Positive Number
 
-### Binary Tree (5/10)
+### Binary Tree (6/10)
 
 - [x] 104 Maximum Depth of Binary Tree
 - [x] 226 Invert Binary Tree
 - [x] 100 Same Tree
 - [x] 94 Binary Tree Inorder Traversal
 - [x] 700 Search in a Binary Search Tree
-- [ ] 101 Symmetric Tree
+- [x] 101 Symmetric Tree
 - [ ] 112 Path Sum
 - [ ] 637 Average of Levels in Binary Tree
 - [ ] 543 Diameter of Binary Tree
