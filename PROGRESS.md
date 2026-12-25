@@ -1,6 +1,6 @@
 # 100 Easy
 
-30/100
+31/100
 
 ### Array (15/15)
 
@@ -35,12 +35,12 @@
 - [x] 415 Add Strings
 - [x] 459 Repeated Substring Pattern
 
-### Hash Table (3/10)
+### Hash Table (4/10)
 
 - [x] 217 Contains Duplicate
 - [x] 771 Jewels and Stones
 - [x] 242 Valid Anagram
-- [ ] 383 Ransom Note
+- [x] 383 Ransom Note
 - [ ] 387 First Unique Character in a String
 - [ ] 349 Intersection of Two Arrays
 - [ ] 1207 Unique Number of Occurrences
