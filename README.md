@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **113** soru  
-100 Easy hedefi: **96/100**
+Toplam: **114** soru  
+100 Easy hedefi: **97/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -18,7 +18,7 @@ Toplam: **113** soru
 | Binary Tree | 10 |
 | Math | 8 |
 | Bit Manipulation | 5 |
-| Dynamic Programming | 2 |
+| Dynamic Programming | 3 |
 
 | No | Problem | Difficulty | Topic | Solution | Time | Space |
 |----|---------|------------|-------|----------|------|-------|
@@ -117,6 +117,7 @@ Toplam: **113** soru
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Two Pointers | [Python](977_SquaresOfASortedArray.ipynb) | O(n) | O(n) |
 | 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | Easy | Stack / Queue | [Python](1047_RemoveAllAdjacentDuplicatesInString.ipynb) | O(n) | O(n) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [Python](1108_DefangingAnIPAddress.ipynb) | O(n) | O(n) |
+| 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | Easy | Dynamic Programming | [Python](1137_NThTribonacciNumber.ipynb) | O(n) | O(1) |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Easy | Hash Table | [Python](1207_UniqueNumberOfOccurrences.ipynb) | O(n) | O(n) |
 | 1221 | [Split a String in Balanced Strings](https://leetcode.com/problems/split-a-string-in-balanced-strings/) | Easy | String | [Python](1221_SplitAStringInBalancedStrings.ipynb) | O(n) | O(1) |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Math | [Python](1281_SubtractTheProductAndSumOfDigitsOfAnInteger.ipynb) | O(log n) | O(1) |
