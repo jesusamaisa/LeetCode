@@ -1,13 +1,13 @@
 # 100 Easy
 
-3/100
+4/100
 
-### Array (3/15)
+### Array (4/15)
 
 - [x] 1929 Concatenation of Array
 - [x] 1480 Running Sum of 1d Array
 - [x] 1431 Kids With the Greatest Number of Candies
-- [ ] 1672 Richest Customer Wealth
+- [x] 1672 Richest Customer Wealth
 - [ ] 485 Max Consecutive Ones
 - [ ] 1365 How Many Numbers Are Smaller Than the Current Number
 - [ ] 867 Transpose Matrix

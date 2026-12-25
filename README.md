@@ -2,12 +2,12 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **20** soru  
-100 Easy hedefi: **3/100**
+Toplam: **21** soru  
+100 Easy hedefi: **4/100**
 
 | Kategori | Soru |
 |----------|------|
-| Array | 6 |
+| Array | 7 |
 | String | 3 |
 | Hash Table | 2 |
 | Two Pointers | 2 |
@@ -36,6 +36,7 @@ Toplam: **20** soru
 | 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium | Dynamic Programming | [Python](474_OnesAndZeroes.ipynb) | O(l * m * n) | O(m * n) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | Array | [Python](1431_KidsWithTheGreatestNumberOfCandies.ipynb) | O(n) | O(n) |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Array | [Python](1480_RunningSumOf1dArray.ipynb) | O(n) | O(1) |
+| 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | Array | [Python](1672_RichestCustomerWealth.ipynb) | O(m * n) | O(1) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Array | [Python](1929_ConcatenationOfArray.ipynb) | O(n) | O(n) |
 | 2536 | [Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one/) | Medium | Array | [Python](2536_IncrementSubmatricesByOne.ipynb) | O(q + n^2) | O(n^2) |
 | 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](https://leetcode.com/problems/minimum-number-of-operations-to-make-all-array-elements-equal-to-1/) | Medium | Array | [Python](2654_MinimumNumberofOperationsToMakeAllArrayElementsEqualto1.ipynb) | O(n^2 * log(max)) | O(1) |
