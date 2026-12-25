@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **97** soru  
-100 Easy hedefi: **80/100**
+Toplam: **98** soru  
+100 Easy hedefi: **81/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -15,7 +15,7 @@ Toplam: **97** soru
 | Stack / Queue | 9 |
 | Linked List | 10 |
 | Binary Search | 9 |
-| Binary Tree | 7 |
+| Binary Tree | 8 |
 | Math | 1 |
 | Dynamic Programming | 1 |
 
@@ -83,6 +83,7 @@ Toplam: **97** soru
 | 520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | Easy | String | [Python](520_DetectCapital.ipynb) | O(n) | O(1) |
 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Easy | String | [Python](557_ReverseWordsInAStringIII.ipynb) | O(n) | O(n) |
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Array | [Python](605_CanPlaceFlowers.ipynb) | O(n) | O(1) |
+| 637 | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree/) | Easy | Binary Tree | [Python](637_AverageOfLevelsInBinaryTree.ipynb) | O(n) | O(w) |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Sliding Window | [Python](643_MaximumAverageSubarrayI.ipynb) | O(n) | O(1) |
 | 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | Two Pointers | [Python](680_ValidPalindromeII.ipynb) | O(n) | O(1) |
 | 682 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Stack / Queue | [Python](682_BaseballGame.ipynb) | O(n) | O(n) |
