@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **98** soru  
-100 Easy hedefi: **81/100**
+Toplam: **99** soru  
+100 Easy hedefi: **82/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -15,7 +15,7 @@ Toplam: **98** soru
 | Stack / Queue | 9 |
 | Linked List | 10 |
 | Binary Search | 9 |
-| Binary Tree | 8 |
+| Binary Tree | 9 |
 | Math | 1 |
 | Dynamic Programming | 1 |
 
@@ -81,6 +81,7 @@ Toplam: **98** soru
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array | [Python](485_MaxConsecutiveOnes.ipynb) | O(n) | O(1) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | Easy | Stack / Queue | [Python](496_NextGreaterElementI.ipynb) | O(n + m) | O(m) |
 | 520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | Easy | String | [Python](520_DetectCapital.ipynb) | O(n) | O(1) |
+| 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | Binary Tree | [Python](543_DiameterOfBinaryTree.ipynb) | O(n) | O(h) |
 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Easy | String | [Python](557_ReverseWordsInAStringIII.ipynb) | O(n) | O(n) |
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Array | [Python](605_CanPlaceFlowers.ipynb) | O(n) | O(1) |
 | 637 | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree/) | Easy | Binary Tree | [Python](637_AverageOfLevelsInBinaryTree.ipynb) | O(n) | O(w) |
