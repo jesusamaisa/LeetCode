@@ -1,6 +1,6 @@
 # 100 Easy
 
-26/100
+27/100
 
 ### Array (15/15)
 
@@ -20,7 +20,7 @@
 - [x] 605 Can Place Flowers
 - [x] 118 Pascal's Triangle
 
-### String (11/12)
+### String (12/12)
 
 - [x] 709 To Lower Case
 - [x] 1108 Defanging an IP Address
@@ -33,7 +33,7 @@
 - [x] 796 Rotate String
 - [x] 28 Find the Index of the First Occurrence in a String
 - [x] 415 Add Strings
-- [ ] 459 Repeated Substring Pattern
+- [x] 459 Repeated Substring Pattern
 
 ### Hash Table (0/10)
 

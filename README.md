@@ -2,13 +2,13 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **43** soru  
-100 Easy hedefi: **26/100**
+Toplam: **44** soru  
+100 Easy hedefi: **27/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
-| String | 14 |
+| String | 15 |
 | Hash Table | 2 |
 | Two Pointers | 2 |
 | Stack / Queue | 1 |
@@ -41,6 +41,7 @@ Toplam: **43** soru
 | 415 | [Add Strings](https://leetcode.com/problems/add-strings/) | Easy | String | [Python](415_AddStrings.ipynb) | O(max(n, m)) | O(max(n, m)) |
 | 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string/) | Easy | String | [Python](434_NumberOfSegmentsInAString.ipynb) | O(n) | O(1) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Array | [Python](448_FindAllNumbersDisappearedInAnArray.ipynb) | O(n) | O(1) |
+| 459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | Easy | String | [Python](459_RepeatedSubstringPattern.ipynb) | O(n * sqrt(n)) | O(n) |
 | 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium | Dynamic Programming | [Python](474_OnesAndZeroes.ipynb) | O(l * m * n) | O(m * n) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array | [Python](485_MaxConsecutiveOnes.ipynb) | O(n) | O(1) |
 | 520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | Easy | String | [Python](520_DetectCapital.ipynb) | O(n) | O(1) |
