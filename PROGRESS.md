@@ -1,6 +1,6 @@
 # 100 Easy
 
-16/100
+17/100
 
 ### Array (15/15)
 
@@ -20,10 +20,10 @@
 - [x] 605 Can Place Flowers
 - [x] 118 Pascal's Triangle
 
-### String (1/12)
+### String (2/12)
 
 - [x] 709 To Lower Case
-- [ ] 1108 Defanging an IP Address
+- [x] 1108 Defanging an IP Address
 - [ ] 1678 Goal Parser Interpretation
 - [ ] 1221 Split a String in Balanced Strings
 - [ ] 1768 Merge Strings Alternately
