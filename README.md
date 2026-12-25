@@ -2,13 +2,13 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **34** soru  
-100 Easy hedefi: **17/100**
+Toplam: **35** soru  
+100 Easy hedefi: **18/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
-| String | 5 |
+| String | 6 |
 | Hash Table | 2 |
 | Two Pointers | 2 |
 | Stack / Queue | 1 |
@@ -50,6 +50,7 @@ Toplam: **34** soru
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | Array | [Python](1431_KidsWithTheGreatestNumberOfCandies.ipynb) | O(n) | O(n) |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Array | [Python](1480_RunningSumOf1dArray.ipynb) | O(n) | O(1) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | Array | [Python](1672_RichestCustomerWealth.ipynb) | O(m * n) | O(1) |
+| 1678 | [Goal Parser Interpretation](https://leetcode.com/problems/goal-parser-interpretation/) | Easy | String | [Python](1678_GoalParserInterpretation.ipynb) | O(n) | O(n) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Array | [Python](1929_ConcatenationOfArray.ipynb) | O(n) | O(n) |
 | 2536 | [Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one/) | Medium | Array | [Python](2536_IncrementSubmatricesByOne.ipynb) | O(q + n^2) | O(n^2) |
 | 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](https://leetcode.com/problems/minimum-number-of-operations-to-make-all-array-elements-equal-to-1/) | Medium | Array | [Python](2654_MinimumNumberofOperationsToMakeAllArrayElementsEqualto1.ipynb) | O(n^2 * log(max)) | O(1) |
