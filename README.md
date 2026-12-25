@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **70** soru  
-100 Easy hedefi: **53/100**
+Toplam: **71** soru  
+100 Easy hedefi: **54/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -12,7 +12,7 @@ Toplam: **70** soru
 | Hash Table | 12 |
 | Two Pointers | 10 |
 | Sliding Window | 5 |
-| Stack / Queue | 4 |
+| Stack / Queue | 5 |
 | Linked List | 2 |
 | Binary Search | 2 |
 | Math | 1 |
@@ -70,6 +70,7 @@ Toplam: **70** soru
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array | [Python](724_FindPivotIndex.ipynb) | O(n) | O(1) |
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Easy | Hash Table | [Python](771_JewelsAndStones.ipynb) | O(j + s) | O(j) |
 | 796 | [Rotate String](https://leetcode.com/problems/rotate-string/) | Easy | String | [Python](796_RotateString.ipynb) | O(n^2) | O(n) |
+| 844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | Easy | Stack / Queue | [Python](844_BackspaceStringCompare.ipynb) | O(n + m) | O(n + m) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array | [Python](867_TransposeMatrix.ipynb) | O(m * n) | O(m * n) |
 | 896 | [Monotonic Array](https://leetcode.com/problems/monotonic-array/) | Easy | Array | [Python](896_MonotonicArray.ipynb) | O(n) | O(1) |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | Two Pointers | [Python](977_SquaresOfASortedArray.ipynb) | O(n) | O(n) |
