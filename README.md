@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **108** soru  
-100 Easy hedefi: **91/100**
+Toplam: **109** soru  
+100 Easy hedefi: **92/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -17,7 +17,7 @@ Toplam: **108** soru
 | Binary Search | 9 |
 | Binary Tree | 10 |
 | Math | 8 |
-| Bit Manipulation | 1 |
+| Bit Manipulation | 2 |
 | Dynamic Programming | 1 |
 
 | No | Problem | Difficulty | Topic | Solution | Time | Space |
@@ -53,6 +53,7 @@ Toplam: **108** soru
 | 160 | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | Easy | Linked List | [Python](160_IntersectionOfTwoLinkedLists.ipynb) | O(n + m) | O(1) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array | [Python](169_MajorityElement.ipynb) | O(n) | O(1) |
 | 171 | [Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/) | Easy | Math | [Python](171_ExcelSheetColumnNumber.ipynb) | O(n) | O(1) |
+| 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | Bit Manipulation | [Python](191_NumberOf1Bits.ipynb) | O(k) | O(1) |
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Math | [Python](202_HappyNumber.ipynb) | O(log n) | O(log n) |
 | 203 | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Easy | Linked List | [Python](203_RemoveLinkedListElements.ipynb) | O(n) | O(1) |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table | [Python](205_IsomorphicStrings.ipynb) | O(n) | O(1) |
