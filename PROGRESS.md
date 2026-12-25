@@ -1,6 +1,6 @@
 # 100 Easy
 
-39/100
+40/100
 
 ### Array (15/15)
 
@@ -48,11 +48,11 @@
 - [x] 290 Word Pattern
 - [x] 409 Longest Palindrome
 
-### Two Pointers (2/8)
+### Two Pointers (3/8)
 
 - [x] 344 Reverse String
 - [x] 125 Valid Palindrome
-- [ ] 283 Move Zeroes
+- [x] 283 Move Zeroes
 - [ ] 392 Is Subsequence
 - [ ] 345 Reverse Vowels of a String
 - [ ] 977 Squares of a Sorted Array
