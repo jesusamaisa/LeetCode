@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **80** soru  
-100 Easy hedefi: **63/100**
+Toplam: **81** soru  
+100 Easy hedefi: **64/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -13,7 +13,7 @@ Toplam: **80** soru
 | Two Pointers | 10 |
 | Sliding Window | 5 |
 | Stack / Queue | 9 |
-| Linked List | 7 |
+| Linked List | 8 |
 | Binary Search | 2 |
 | Math | 1 |
 | Dynamic Programming | 1 |
@@ -40,6 +40,7 @@ Toplam: **80** soru
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array | [Python](118_PascalsTriangle.ipynb) | O(n^2) | O(n^2) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array | [Python](121_BestTimeToBuyAndSellStock.ipynb) | O(n) | O(1) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers | [Python](125_ValidPalindrome.ipynb) | O(n) | O(1) |
+| 141 | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | Easy | Linked List | [Python](141_LinkedListCycle.ipynb) | O(n) | O(1) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array | [Python](169_MajorityElement.ipynb) | O(n) | O(1) |
 | 203 | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Easy | Linked List | [Python](203_RemoveLinkedListElements.ipynb) | O(n) | O(1) |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table | [Python](205_IsomorphicStrings.ipynb) | O(n) | O(1) |
