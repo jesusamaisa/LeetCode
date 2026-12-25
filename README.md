@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **73** soru  
-100 Easy hedefi: **56/100**
+Toplam: **74** soru  
+100 Easy hedefi: **57/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -12,7 +12,7 @@ Toplam: **73** soru
 | Hash Table | 12 |
 | Two Pointers | 10 |
 | Sliding Window | 5 |
-| Stack / Queue | 7 |
+| Stack / Queue | 8 |
 | Linked List | 2 |
 | Binary Search | 2 |
 | Math | 1 |
@@ -43,6 +43,7 @@ Toplam: **73** soru
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table | [Python](205_IsomorphicStrings.ipynb) | O(n) | O(1) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash Table | [Python](217_ContainsDuplicate.ipynb) | O(n) | O(n) |
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | Sliding Window | [Python](219_ContainsDuplicateII.ipynb) | O(n) | O(min(n, k)) |
+| 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack / Queue | [Python](225_ImplementStackUsingQueues.ipynb) | push O(n), diğerleri O(1) | O(n) |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack / Queue | [Python](232_ImplementQueueUsingStacks.ipynb) | O(1) amortized | O(n) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table | [Python](242_ValidAnagram.ipynb) | O(n) | O(1) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | [Python](283_MoveZeroes.ipynb) | O(n) | O(1) |
