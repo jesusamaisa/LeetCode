@@ -1,6 +1,6 @@
 # 100 Easy
 
-22/100
+23/100
 
 ### Array (15/15)
 
@@ -20,7 +20,7 @@
 - [x] 605 Can Place Flowers
 - [x] 118 Pascal's Triangle
 
-### String (7/12)
+### String (8/12)
 
 - [x] 709 To Lower Case
 - [x] 1108 Defanging an IP Address
@@ -29,7 +29,7 @@
 - [x] 1768 Merge Strings Alternately
 - [x] 434 Number of Segments in a String
 - [x] 520 Detect Capital
-- [ ] 557 Reverse Words in a String III
+- [x] 557 Reverse Words in a String III
 - [ ] 796 Rotate String
 - [ ] 28 Find the Index of the First Occurrence in a String
 - [ ] 415 Add Strings
