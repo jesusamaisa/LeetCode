@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **82** soru  
-100 Easy hedefi: **65/100**
+Toplam: **83** soru  
+100 Easy hedefi: **66/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -13,7 +13,7 @@ Toplam: **82** soru
 | Two Pointers | 10 |
 | Sliding Window | 5 |
 | Stack / Queue | 9 |
-| Linked List | 9 |
+| Linked List | 10 |
 | Binary Search | 2 |
 | Math | 1 |
 | Dynamic Programming | 1 |
@@ -50,6 +50,7 @@ Toplam: **82** soru
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | Sliding Window | [Python](219_ContainsDuplicateII.ipynb) | O(n) | O(min(n, k)) |
 | 225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | Stack / Queue | [Python](225_ImplementStackUsingQueues.ipynb) | push O(n), diğerleri O(1) | O(n) |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack / Queue | [Python](232_ImplementQueueUsingStacks.ipynb) | O(1) amortized | O(n) |
+| 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | Linked List | [Python](234_PalindromeLinkedList.ipynb) | O(n) | O(1) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table | [Python](242_ValidAnagram.ipynb) | O(n) | O(1) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers | [Python](283_MoveZeroes.ipynb) | O(n) | O(1) |
 | 290 | [Word Pattern](https://leetcode.com/problems/word-pattern/) | Easy | Hash Table | [Python](290_WordPattern.ipynb) | O(n) | O(n) |
