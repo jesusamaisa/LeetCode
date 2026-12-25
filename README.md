@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **94** soru  
-100 Easy hedefi: **77/100**
+Toplam: **95** soru  
+100 Easy hedefi: **78/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -15,7 +15,7 @@ Toplam: **94** soru
 | Stack / Queue | 9 |
 | Linked List | 10 |
 | Binary Search | 9 |
-| Binary Tree | 4 |
+| Binary Tree | 5 |
 | Math | 1 |
 | Dynamic Programming | 1 |
 
@@ -84,6 +84,7 @@ Toplam: **94** soru
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Sliding Window | [Python](643_MaximumAverageSubarrayI.ipynb) | O(n) | O(1) |
 | 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | Two Pointers | [Python](680_ValidPalindromeII.ipynb) | O(n) | O(1) |
 | 682 | [Baseball Game](https://leetcode.com/problems/baseball-game/) | Easy | Stack / Queue | [Python](682_BaseballGame.ipynb) | O(n) | O(n) |
+| 700 | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | Easy | Binary Tree | [Python](700_SearchInABinarySearchTree.ipynb) | O(h) | O(1) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Binary Search | [Python](704_BinarySearch.ipynb) | O(log n) | O(1) |
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | String | [Python](709_ToLowerCase.ipynb) | O(n) | O(n) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array | [Python](724_FindPivotIndex.ipynb) | O(n) | O(1) |
