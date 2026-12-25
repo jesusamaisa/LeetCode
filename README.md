@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **114** soru  
-100 Easy hedefi: **97/100**
+Toplam: **115** soru  
+100 Easy hedefi: **98/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -18,7 +18,7 @@ Toplam: **114** soru
 | Binary Tree | 10 |
 | Math | 8 |
 | Bit Manipulation | 5 |
-| Dynamic Programming | 3 |
+| Dynamic Programming | 4 |
 
 | No | Problem | Difficulty | Topic | Solution | Time | Space |
 |----|---------|------------|-------|----------|------|-------|
@@ -37,6 +37,7 @@ Toplam: **114** soru
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array | [Python](66_PlusOne.ipynb) | O(n) | O(n) |
 | 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | Easy | String | [Python](67_AddBinary.ipynb) | O(max(n, m)) | O(max(n, m)) |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Binary Search | [Python](69_Sqrt%28x%29.ipynb) | O(log n) | O(1) |
+| 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Easy | Dynamic Programming | [Python](70_ClimbingStairs.ipynb) | O(n) | O(1) |
 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | Linked List | [Python](83_RemoveDuplicatesFromSortedList.ipynb) | O(n) | O(1) |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Two Pointers | [Python](88_MergeSortedArray.ipynb) | O(m + n) | O(1) |
 | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy | Binary Tree | [Python](94_BinaryTreeInorderTraversal.ipynb) | O(n) | O(h) |
