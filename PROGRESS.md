@@ -1,8 +1,8 @@
 # 100 Easy
 
-14/100
+15/100
 
-### Array (14/15)
+### Array (15/15)
 
 - [x] 1929 Concatenation of Array
 - [x] 1480 Running Sum of 1d Array
@@ -18,7 +18,7 @@
 - [x] 414 Third Maximum Number
 - [x] 448 Find All Numbers Disappeared in an Array
 - [x] 605 Can Place Flowers
-- [ ] 118 Pascal's Triangle
+- [x] 118 Pascal's Triangle
 
 ### String (0/12)
 

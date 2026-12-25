@@ -2,12 +2,12 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **31** soru  
-100 Easy hedefi: **14/100**
+Toplam: **32** soru  
+100 Easy hedefi: **15/100**
 
 | Kategori | Soru |
 |----------|------|
-| Array | 17 |
+| Array | 18 |
 | String | 3 |
 | Hash Table | 2 |
 | Two Pointers | 2 |
@@ -33,6 +33,7 @@ Toplam: **31** soru
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array | [Python](66_PlusOne.ipynb) | O(n) | O(n) |
 | 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | Easy | String | [Python](67_AddBinary.ipynb) | O(max(n, m)) | O(max(n, m)) |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Binary Search | [Python](69_Sqrt%28x%29.ipynb) | O(log n) | O(1) |
+| 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array | [Python](118_PascalsTriangle.ipynb) | O(n^2) | O(n^2) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array | [Python](121_BestTimeToBuyAndSellStock.ipynb) | O(n) | O(1) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array | [Python](169_MajorityElement.ipynb) | O(n) | O(1) |
 | 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Easy | Array | [Python](414_ThirdMaximumNumber.ipynb) | O(n) | O(1) |
