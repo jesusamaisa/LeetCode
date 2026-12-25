@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **76** soru  
-100 Easy hedefi: **59/100**
+Toplam: **77** soru  
+100 Easy hedefi: **60/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -13,7 +13,7 @@ Toplam: **76** soru
 | Two Pointers | 10 |
 | Sliding Window | 5 |
 | Stack / Queue | 9 |
-| Linked List | 3 |
+| Linked List | 4 |
 | Binary Search | 2 |
 | Math | 1 |
 | Dynamic Programming | 1 |
@@ -83,6 +83,7 @@ Toplam: **76** soru
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [Python](1108_DefangingAnIPAddress.ipynb) | O(n) | O(n) |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Easy | Hash Table | [Python](1207_UniqueNumberOfOccurrences.ipynb) | O(n) | O(n) |
 | 1221 | [Split a String in Balanced Strings](https://leetcode.com/problems/split-a-string-in-balanced-strings/) | Easy | String | [Python](1221_SplitAStringInBalancedStrings.ipynb) | O(n) | O(1) |
+| 1290 | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | Easy | Linked List | [Python](1290_ConvertBinaryNumberInALinkedListToInteger.ipynb) | O(n) | O(1) |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | Array | [Python](1365_HowManyNumbersAreSmallerThanTheCurrentNumber.ipynb) | O(n) | O(n) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | Array | [Python](1431_KidsWithTheGreatestNumberOfCandies.ipynb) | O(n) | O(n) |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Array | [Python](1480_RunningSumOf1dArray.ipynb) | O(n) | O(1) |

@@ -1,6 +1,6 @@
 # 100 Easy
 
-59/100
+60/100
 
 ### Array (15/15)
 
@@ -78,10 +78,10 @@
 - [x] 225 Implement Stack using Queues
 - [x] 496 Next Greater Element I
 
-### Linked List (1/8)
+### Linked List (2/8)
 
 - [x] 876 Middle of the Linked List
-- [ ] 1290 Convert Binary Number in a Linked List to Integer
+- [x] 1290 Convert Binary Number in a Linked List to Integer
 - [ ] 206 Reverse Linked List
 - [ ] 83 Remove Duplicates from Sorted List
 - [ ] 203 Remove Linked List Elements
