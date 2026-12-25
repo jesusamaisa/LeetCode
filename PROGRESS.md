@@ -1,8 +1,8 @@
 # 100 Easy
 
-8/100
+9/100
 
-### Array (8/15)
+### Array (9/15)
 
 - [x] 1929 Concatenation of Array
 - [x] 1480 Running Sum of 1d Array
@@ -12,7 +12,7 @@
 - [x] 1365 How Many Numbers Are Smaller Than the Current Number
 - [x] 867 Transpose Matrix
 - [x] 724 Find Pivot Index
-- [ ] 896 Monotonic Array
+- [x] 896 Monotonic Array
 - [ ] 121 Best Time to Buy and Sell Stock
 - [ ] 169 Majority Element
 - [ ] 414 Third Maximum Number
