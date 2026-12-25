@@ -1,8 +1,8 @@
 # 100 Easy
 
-6/100
+7/100
 
-### Array (6/15)
+### Array (7/15)
 
 - [x] 1929 Concatenation of Array
 - [x] 1480 Running Sum of 1d Array
@@ -10,7 +10,7 @@
 - [x] 1672 Richest Customer Wealth
 - [x] 485 Max Consecutive Ones
 - [x] 1365 How Many Numbers Are Smaller Than the Current Number
-- [ ] 867 Transpose Matrix
+- [x] 867 Transpose Matrix
 - [ ] 724 Find Pivot Index
 - [ ] 896 Monotonic Array
 - [ ] 121 Best Time to Buy and Sell Stock
