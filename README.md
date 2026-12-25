@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **62** soru  
-100 Easy hedefi: **45/100**
+Toplam: **63** soru  
+100 Easy hedefi: **46/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -11,6 +11,7 @@ Toplam: **62** soru
 | String | 15 |
 | Hash Table | 12 |
 | Two Pointers | 10 |
+| Sliding Window | 1 |
 | Stack / Queue | 1 |
 | Linked List | 2 |
 | Binary Search | 2 |
@@ -78,6 +79,7 @@ Toplam: **62** soru
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | Array | [Python](1672_RichestCustomerWealth.ipynb) | O(m * n) | O(1) |
 | 1678 | [Goal Parser Interpretation](https://leetcode.com/problems/goal-parser-interpretation/) | Easy | String | [Python](1678_GoalParserInterpretation.ipynb) | O(n) | O(n) |
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Easy | String | [Python](1768_MergeStringsAlternately.ipynb) | O(n + m) | O(n + m) |
+| 1876 | [Substrings of Size Three with Distinct Characters](https://leetcode.com/problems/substrings-of-size-three-with-distinct-characters/) | Easy | Sliding Window | [Python](1876_SubstringsOfSizeThreeWithDistinctCharacters.ipynb) | O(n) | O(1) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Array | [Python](1929_ConcatenationOfArray.ipynb) | O(n) | O(n) |
 | 2536 | [Increment Submatrices by One](https://leetcode.com/problems/increment-submatrices-by-one/) | Medium | Array | [Python](2536_IncrementSubmatricesByOne.ipynb) | O(q + n^2) | O(n^2) |
 | 2654 | [Minimum Number of Operations to Make All Array Elements Equal to 1](https://leetcode.com/problems/minimum-number-of-operations-to-make-all-array-elements-equal-to-1/) | Medium | Array | [Python](2654_MinimumNumberofOperationsToMakeAllArrayElementsEqualto1.ipynb) | O(n^2 * log(max)) | O(1) |
