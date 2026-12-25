@@ -1,6 +1,6 @@
 # 100 Easy
 
-84/100
+85/100
 
 ### Array (15/15)
 
@@ -112,10 +112,10 @@
 - [x] 543 Diameter of Binary Tree
 - [x] 110 Balanced Binary Tree
 
-### Math (1/7)
+### Math (2/7)
 
 - [x] 412 Fizz Buzz
-- [ ] 1281 Subtract the Product and Sum of Digits of an Integer
+- [x] 1281 Subtract the Product and Sum of Digits of an Integer
 - [ ] 258 Add Digits
 - [ ] 326 Power of Three
 - [ ] 263 Ugly Number

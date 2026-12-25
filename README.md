@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **101** soru  
-100 Easy hedefi: **84/100**
+Toplam: **102** soru  
+100 Easy hedefi: **85/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -16,7 +16,7 @@ Toplam: **101** soru
 | Linked List | 10 |
 | Binary Search | 9 |
 | Binary Tree | 10 |
-| Math | 2 |
+| Math | 3 |
 | Dynamic Programming | 1 |
 
 | No | Problem | Difficulty | Topic | Solution | Time | Space |
@@ -107,6 +107,7 @@ Toplam: **101** soru
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [Python](1108_DefangingAnIPAddress.ipynb) | O(n) | O(n) |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Easy | Hash Table | [Python](1207_UniqueNumberOfOccurrences.ipynb) | O(n) | O(n) |
 | 1221 | [Split a String in Balanced Strings](https://leetcode.com/problems/split-a-string-in-balanced-strings/) | Easy | String | [Python](1221_SplitAStringInBalancedStrings.ipynb) | O(n) | O(1) |
+| 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Math | [Python](1281_SubtractTheProductAndSumOfDigitsOfAnInteger.ipynb) | O(log n) | O(1) |
 | 1290 | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | Easy | Linked List | [Python](1290_ConvertBinaryNumberInALinkedListToInteger.ipynb) | O(n) | O(1) |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | Array | [Python](1365_HowManyNumbersAreSmallerThanTheCurrentNumber.ipynb) | O(n) | O(n) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | Array | [Python](1431_KidsWithTheGreatestNumberOfCandies.ipynb) | O(n) | O(n) |
