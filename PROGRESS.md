@@ -1,8 +1,8 @@
 # 100 Easy
 
-12/100
+13/100
 
-### Array (12/15)
+### Array (13/15)
 
 - [x] 1929 Concatenation of Array
 - [x] 1480 Running Sum of 1d Array
@@ -16,7 +16,7 @@
 - [x] 121 Best Time to Buy and Sell Stock
 - [x] 169 Majority Element
 - [x] 414 Third Maximum Number
-- [ ] 448 Find All Numbers Disappeared in an Array
+- [x] 448 Find All Numbers Disappeared in an Array
 - [ ] 605 Can Place Flowers
 - [ ] 118 Pascal's Triangle
 
