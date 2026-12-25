@@ -2,13 +2,13 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **37** soru  
-100 Easy hedefi: **20/100**
+Toplam: **38** soru  
+100 Easy hedefi: **21/100**
 
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
-| String | 8 |
+| String | 9 |
 | Hash Table | 2 |
 | Two Pointers | 2 |
 | Stack / Queue | 1 |
@@ -37,6 +37,7 @@ Toplam: **37** soru
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array | [Python](121_BestTimeToBuyAndSellStock.ipynb) | O(n) | O(1) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array | [Python](169_MajorityElement.ipynb) | O(n) | O(1) |
 | 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Easy | Array | [Python](414_ThirdMaximumNumber.ipynb) | O(n) | O(1) |
+| 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string/) | Easy | String | [Python](434_NumberOfSegmentsInAString.ipynb) | O(n) | O(1) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Array | [Python](448_FindAllNumbersDisappearedInAnArray.ipynb) | O(n) | O(1) |
 | 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium | Dynamic Programming | [Python](474_OnesAndZeroes.ipynb) | O(l * m * n) | O(m * n) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array | [Python](485_MaxConsecutiveOnes.ipynb) | O(n) | O(1) |
