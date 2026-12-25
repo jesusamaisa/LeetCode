@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **87** soru  
-100 Easy hedefi: **70/100**
+Toplam: **88** soru  
+100 Easy hedefi: **71/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -14,7 +14,7 @@ Toplam: **87** soru
 | Sliding Window | 5 |
 | Stack / Queue | 9 |
 | Linked List | 10 |
-| Binary Search | 6 |
+| Binary Search | 7 |
 | Math | 1 |
 | Dynamic Programming | 1 |
 
@@ -67,6 +67,7 @@ Toplam: **87** soru
 | 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Easy | Array | [Python](414_ThirdMaximumNumber.ipynb) | O(n) | O(1) |
 | 415 | [Add Strings](https://leetcode.com/problems/add-strings/) | Easy | String | [Python](415_AddStrings.ipynb) | O(max(n, m)) | O(max(n, m)) |
 | 434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string/) | Easy | String | [Python](434_NumberOfSegmentsInAString.ipynb) | O(n) | O(1) |
+| 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | Easy | Binary Search | [Python](441_ArrangingCoins.ipynb) | O(log n) | O(1) |
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Array | [Python](448_FindAllNumbersDisappearedInAnArray.ipynb) | O(n) | O(1) |
 | 459 | [Repeated Substring Pattern](https://leetcode.com/problems/repeated-substring-pattern/) | Easy | String | [Python](459_RepeatedSubstringPattern.ipynb) | O(n * sqrt(n)) | O(n) |
 | 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium | Dynamic Programming | [Python](474_OnesAndZeroes.ipynb) | O(l * m * n) | O(m * n) |
