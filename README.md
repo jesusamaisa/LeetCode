@@ -2,12 +2,12 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **28** soru  
-100 Easy hedefi: **11/100**
+Toplam: **29** soru  
+100 Easy hedefi: **12/100**
 
 | Kategori | Soru |
 |----------|------|
-| Array | 14 |
+| Array | 15 |
 | String | 3 |
 | Hash Table | 2 |
 | Two Pointers | 2 |
@@ -35,6 +35,7 @@ Toplam: **28** soru
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Binary Search | [Python](69_Sqrt%28x%29.ipynb) | O(log n) | O(1) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array | [Python](121_BestTimeToBuyAndSellStock.ipynb) | O(n) | O(1) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array | [Python](169_MajorityElement.ipynb) | O(n) | O(1) |
+| 414 | [Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Easy | Array | [Python](414_ThirdMaximumNumber.ipynb) | O(n) | O(1) |
 | 474 | [Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/) | Medium | Dynamic Programming | [Python](474_OnesAndZeroes.ipynb) | O(l * m * n) | O(m * n) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array | [Python](485_MaxConsecutiveOnes.ipynb) | O(n) | O(1) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array | [Python](724_FindPivotIndex.ipynb) | O(n) | O(1) |
