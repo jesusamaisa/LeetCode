@@ -5,6 +5,8 @@ Python ile çözdüğüm LeetCode soruları.
 Toplam: **117** soru  
 100 Easy hedefi: **100/100**
 
+Tekrar notları: [REVIEW.md](REVIEW.md)
+
 | Kategori | Soru |
 |----------|------|
 | Array | 18 |
