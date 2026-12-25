@@ -2,8 +2,8 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **79** soru  
-100 Easy hedefi: **62/100**
+Toplam: **80** soru  
+100 Easy hedefi: **63/100**
 
 | Kategori | Soru |
 |----------|------|
@@ -13,7 +13,7 @@ Toplam: **79** soru
 | Two Pointers | 10 |
 | Sliding Window | 5 |
 | Stack / Queue | 9 |
-| Linked List | 6 |
+| Linked List | 7 |
 | Binary Search | 2 |
 | Math | 1 |
 | Dynamic Programming | 1 |
@@ -41,6 +41,7 @@ Toplam: **79** soru
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array | [Python](121_BestTimeToBuyAndSellStock.ipynb) | O(n) | O(1) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers | [Python](125_ValidPalindrome.ipynb) | O(n) | O(1) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array | [Python](169_MajorityElement.ipynb) | O(n) | O(1) |
+| 203 | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Easy | Linked List | [Python](203_RemoveLinkedListElements.ipynb) | O(n) | O(1) |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table | [Python](205_IsomorphicStrings.ipynb) | O(n) | O(1) |
 | 206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | Linked List | [Python](206_ReverseLinkedList.ipynb) | O(n) | O(1) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Hash Table | [Python](217_ContainsDuplicate.ipynb) | O(n) | O(n) |
