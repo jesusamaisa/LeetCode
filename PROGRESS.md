@@ -137,3 +137,18 @@
 - [x] 70 Climbing Stairs
 - [x] 746 Min Cost Climbing Stairs
 - [x] 338 Counting Bits
+
+# 10 Medium
+
+1/10
+
+- [x] 238 Product of Array Except Self
+- [ ] 49 Group Anagrams
+- [ ] 198 House Robber
+- [ ] 11 Container With Most Water
+- [ ] 3 Longest Substring Without Repeating Characters
+- [ ] 19 Remove Nth Node From End of List
+- [ ] 739 Daily Temperatures
+- [ ] 98 Validate Binary Search Tree
+- [ ] 33 Search in Rotated Sorted Array
+- [ ] 200 Number of Islands

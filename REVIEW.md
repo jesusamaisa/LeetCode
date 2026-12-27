@@ -15,7 +15,7 @@
 | Seviye seviye gezme | BFS | [637. Average of Levels in Binary Tree](637_AverageOfLevelsInBinaryTree.ipynb) |
 | Kaç farklı yol, en az maliyet | DP | [70. Climbing Stairs](70_ClimbingStairs.ipynb), [746. Min Cost Climbing Stairs](746_MinCostClimbingStairs.ipynb) |
 | Biri hariç hepsi çift | XOR | [136. Single Number](136_SingleNumber.ipynb), [268. Missing Number](268_MissingNumber.ipynb) |
-| Aralık toplamı, sol / sağ toplam | Prefix sum | [1480. Running Sum of 1d Array](1480_RunningSumOf1dArray.ipynb), [724. Find Pivot Index](724_FindPivotIndex.ipynb) |
+| Aralık toplamı, sol / sağ toplam | Prefix sum | [1480. Running Sum of 1d Array](1480_RunningSumOf1dArray.ipynb), [724. Find Pivot Index](724_FindPivotIndex.ipynb), [238. Product of Array Except Self](238_ProductOfArrayExceptSelf.ipynb) |
 
 ## Hash Map / Set
 
@@ -116,7 +116,7 @@ n yaklaşık 10^5 ise O(n^2) büyük ihtimalle süreyi aşar.
 
 ## Kategoriler
 
-- **Array:** [1929](1929_ConcatenationOfArray.ipynb), [1480](1480_RunningSumOf1dArray.ipynb), [1431](1431_KidsWithTheGreatestNumberOfCandies.ipynb), [1672](1672_RichestCustomerWealth.ipynb), [485](485_MaxConsecutiveOnes.ipynb), [1365](1365_HowManyNumbersAreSmallerThanTheCurrentNumber.ipynb), [867](867_TransposeMatrix.ipynb), [724](724_FindPivotIndex.ipynb), [896](896_MonotonicArray.ipynb), [121](121_BestTimeToBuyAndSellStock.ipynb), [169](169_MajorityElement.ipynb), [414](414_ThirdMaximumNumber.ipynb), [448](448_FindAllNumbersDisappearedInAnArray.ipynb), [605](605_CanPlaceFlowers.ipynb), [118](118_PascalsTriangle.ipynb)
+- **Array:** [1929](1929_ConcatenationOfArray.ipynb), [1480](1480_RunningSumOf1dArray.ipynb), [1431](1431_KidsWithTheGreatestNumberOfCandies.ipynb), [1672](1672_RichestCustomerWealth.ipynb), [485](485_MaxConsecutiveOnes.ipynb), [1365](1365_HowManyNumbersAreSmallerThanTheCurrentNumber.ipynb), [867](867_TransposeMatrix.ipynb), [724](724_FindPivotIndex.ipynb), [896](896_MonotonicArray.ipynb), [121](121_BestTimeToBuyAndSellStock.ipynb), [169](169_MajorityElement.ipynb), [414](414_ThirdMaximumNumber.ipynb), [448](448_FindAllNumbersDisappearedInAnArray.ipynb), [605](605_CanPlaceFlowers.ipynb), [118](118_PascalsTriangle.ipynb), [238](238_ProductOfArrayExceptSelf.ipynb)
 - **String:** [709](709_ToLowerCase.ipynb), [1108](1108_DefangingAnIPAddress.ipynb), [1678](1678_GoalParserInterpretation.ipynb), [1221](1221_SplitAStringInBalancedStrings.ipynb), [1768](1768_MergeStringsAlternately.ipynb), [434](434_NumberOfSegmentsInAString.ipynb), [520](520_DetectCapital.ipynb), [557](557_ReverseWordsInAStringIII.ipynb), [796](796_RotateString.ipynb), [28](28_FindTheIndexOfTheFirstOccurrenceInAString.ipynb), [415](415_AddStrings.ipynb), [459](459_RepeatedSubstringPattern.ipynb)
 - **Hash Table:** [217](217_ContainsDuplicate.ipynb), [771](771_JewelsAndStones.ipynb), [242](242_ValidAnagram.ipynb), [383](383_RansomNote.ipynb), [387](387_FirstUniqueCharacterInAString.ipynb), [349](349_IntersectionOfTwoArrays.ipynb), [1207](1207_UniqueNumberOfOccurrences.ipynb), [205](205_IsomorphicStrings.ipynb), [290](290_WordPattern.ipynb), [409](409_LongestPalindrome.ipynb)
 - **Two Pointers:** [344](344_ReverseString.ipynb), [125](125_ValidPalindrome.ipynb), [283](283_MoveZeroes.ipynb), [392](392_IsSubsequence.ipynb), [345](345_ReverseVowelsOfAString.ipynb), [977](977_SquaresOfASortedArray.ipynb), [88](88_MergeSortedArray.ipynb), [680](680_ValidPalindromeII.ipynb)
@@ -233,3 +233,4 @@ n yaklaşık 10^5 ise O(n^2) büyük ihtimalle süreyi aşar.
 | [70. Climbing Stairs](70_ClimbingStairs.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | [746. Min Cost Climbing Stairs](746_MinCostClimbingStairs.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | [338. Counting Bits](338_CountingBits.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
+| [238. Product of Array Except Self](238_ProductOfArrayExceptSelf.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |

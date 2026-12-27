@@ -2,14 +2,14 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **117** soru  
+Toplam: **118** soru (113 Easy, 5 Medium)  
 100 Easy hedefi: **100/100**
 
 Tekrar notları: [REVIEW.md](REVIEW.md)
 
 | Kategori | Soru |
 |----------|------|
-| Array | 18 |
+| Array | 19 |
 | String | 15 |
 | Hash Table | 12 |
 | Two Pointers | 10 |
@@ -68,6 +68,7 @@ Tekrar notları: [REVIEW.md](REVIEW.md)
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | Bit Manipulation | [Python](231_PowerOfTwo.ipynb) | O(1) | O(1) |
 | 232 | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | Stack / Queue | [Python](232_ImplementQueueUsingStacks.ipynb) | O(1) amortized | O(n) |
 | 234 | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | Easy | Linked List | [Python](234_PalindromeLinkedList.ipynb) | O(n) | O(1) |
+| 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array | [Python](238_ProductOfArrayExceptSelf.ipynb) | O(n) | O(1) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Hash Table | [Python](242_ValidAnagram.ipynb) | O(n) | O(1) |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | Math | [Python](258_AddDigits.ipynb) | O(1) | O(1) |
 | 263 | [Ugly Number](https://leetcode.com/problems/ugly-number/) | Easy | Math | [Python](263_UglyNumber.ipynb) | O(log n) | O(1) |
