@@ -2,7 +2,7 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **126** soru (113 Easy, 13 Medium)  
+Toplam: **127** soru (113 Easy, 14 Medium)  
 100 Easy hedefi: **100/100**
 
 Tekrar notları: [REVIEW.md](REVIEW.md)
@@ -18,6 +18,7 @@ Tekrar notları: [REVIEW.md](REVIEW.md)
 | Linked List | 11 |
 | Binary Search | 10 |
 | Binary Tree | 11 |
+| Graph | 1 |
 | Math | 8 |
 | Bit Manipulation | 5 |
 | Dynamic Programming | 7 |
@@ -64,6 +65,7 @@ Tekrar notları: [REVIEW.md](REVIEW.md)
 | 171 | [Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/) | Easy | Math | [Python](171_ExcelSheetColumnNumber.ipynb) | O(n) | O(1) |
 | 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | Bit Manipulation | [Python](191_NumberOf1Bits.ipynb) | O(k) | O(1) |
 | 198 | [House Robber](https://leetcode.com/problems/house-robber/) | Medium | Dynamic Programming | [Python](198_HouseRobber.ipynb) | O(n) | O(1) |
+| 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Graph | [Python](200_NumberOfIslands.ipynb) | O(m * n) | O(m * n) |
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | Math | [Python](202_HappyNumber.ipynb) | O(log n) | O(log n) |
 | 203 | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | Easy | Linked List | [Python](203_RemoveLinkedListElements.ipynb) | O(n) | O(1) |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | Easy | Hash Table | [Python](205_IsomorphicStrings.ipynb) | O(n) | O(1) |

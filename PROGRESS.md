@@ -140,7 +140,7 @@
 
 # 10 Medium
 
-9/10
+10/10
 
 - [x] 238 Product of Array Except Self
 - [x] 49 Group Anagrams
@@ -151,4 +151,4 @@
 - [x] 739 Daily Temperatures
 - [x] 98 Validate Binary Search Tree
 - [x] 33 Search in Rotated Sorted Array
-- [ ] 200 Number of Islands
+- [x] 200 Number of Islands

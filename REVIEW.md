@@ -13,6 +13,7 @@
 | Orta node, döngü | Slow / fast | [876. Middle of the Linked List](876_MiddleOfTheLinkedList.ipynb), [141. Linked List Cycle](141_LinkedListCycle.ipynb) |
 | Ağaçta derinlik, yol | DFS | [104. Maximum Depth of Binary Tree](104_MaximumDepthOfBinaryTree.ipynb), [112. Path Sum](112_PathSum.ipynb) |
 | Seviye seviye gezme | BFS | [637. Average of Levels in Binary Tree](637_AverageOfLevelsInBinaryTree.ipynb) |
+| Izgarada bağlı parçaları bulma | BFS / DFS | [200. Number of Islands](200_NumberOfIslands.ipynb) |
 | Kaç farklı yol, en az maliyet | DP | [70. Climbing Stairs](70_ClimbingStairs.ipynb), [746. Min Cost Climbing Stairs](746_MinCostClimbingStairs.ipynb) |
 | Biri hariç hepsi çift | XOR | [136. Single Number](136_SingleNumber.ipynb), [268. Missing Number](268_MissingNumber.ipynb) |
 | Aralık toplamı, sol / sağ toplam | Prefix sum | [1480. Running Sum of 1d Array](1480_RunningSumOf1dArray.ipynb), [724. Find Pivot Index](724_FindPivotIndex.ipynb), [238. Product of Array Except Self](238_ProductOfArrayExceptSelf.ipynb) |
@@ -133,6 +134,7 @@ n yaklaşık 10^5 ise O(n^2) büyük ihtimalle süreyi aşar.
 - **Linked List:** [876](876_MiddleOfTheLinkedList.ipynb), [1290](1290_ConvertBinaryNumberInALinkedListToInteger.ipynb), [206](206_ReverseLinkedList.ipynb), [83](83_RemoveDuplicatesFromSortedList.ipynb), [203](203_RemoveLinkedListElements.ipynb), [141](141_LinkedListCycle.ipynb), [160](160_IntersectionOfTwoLinkedLists.ipynb), [234](234_PalindromeLinkedList.ipynb), [19](19_RemoveNthNodeFromEndOfList.ipynb)
 - **Binary Search:** [704](704_BinarySearch.ipynb), [374](374_GuessNumberHigherOrLower.ipynb), [278](278_FirstBadVersion.ipynb), [367](367_ValidPerfectSquare.ipynb), [441](441_ArrangingCoins.ipynb), [744](744_FindSmallestLetterGreaterThanTarget.ipynb), [1539](1539_KthMissingPositiveNumber.ipynb), [33](33_SearchInRotatedSortedArray.ipynb)
 - **Binary Tree:** [104](104_MaximumDepthOfBinaryTree.ipynb), [226](226_InvertBinaryTree.ipynb), [100](100_SameTree.ipynb), [94](94_BinaryTreeInorderTraversal.ipynb), [700](700_SearchInABinarySearchTree.ipynb), [101](101_SymmetricTree.ipynb), [112](112_PathSum.ipynb), [637](637_AverageOfLevelsInBinaryTree.ipynb), [543](543_DiameterOfBinaryTree.ipynb), [110](110_BalancedBinaryTree.ipynb), [98](98_ValidateBinarySearchTree.ipynb)
+- **Graph:** [200](200_NumberOfIslands.ipynb)
 - **Math:** [412](412_FizzBuzz.ipynb), [1281](1281_SubtractTheProductAndSumOfDigitsOfAnInteger.ipynb), [258](258_AddDigits.ipynb), [326](326_PowerOfThree.ipynb), [263](263_UglyNumber.ipynb), [171](171_ExcelSheetColumnNumber.ipynb), [202](202_HappyNumber.ipynb)
 - **Bit Manipulation:** [136](136_SingleNumber.ipynb), [191](191_NumberOf1Bits.ipynb), [231](231_PowerOfTwo.ipynb), [461](461_HammingDistance.ipynb), [268](268_MissingNumber.ipynb)
 - **Dynamic Programming:** [509](509_FibonacciNumber.ipynb), [1137](1137_NThTribonacciNumber.ipynb), [70](70_ClimbingStairs.ipynb), [746](746_MinCostClimbingStairs.ipynb), [338](338_CountingBits.ipynb), [198](198_HouseRobber.ipynb)
@@ -250,3 +252,4 @@ n yaklaşık 10^5 ise O(n^2) büyük ihtimalle süreyi aşar.
 | [739. Daily Temperatures](739_DailyTemperatures.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | [98. Validate Binary Search Tree](98_ValidateBinarySearchTree.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | [33. Search in Rotated Sorted Array](33_SearchInRotatedSortedArray.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
+| [200. Number of Islands](200_NumberOfIslands.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
