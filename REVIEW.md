@@ -59,6 +59,7 @@
 - Tam değeri arıyorsam `left <= right`, `mid + 1` / `mid - 1`: [704. Binary Search](704_BinarySearch.ipynb)
 - İlk sağlayanı arıyorsam `left < right`, `right = mid`: [278. First Bad Version](278_FirstBadVersion.ipynb)
 - Dizi olmasa da olur, cevabın aralığında da aranır: [69. Sqrt(x)](69_Sqrt%28x%29.ipynb), [441. Arranging Coins](441_ArrangingCoins.ipynb)
+- Döndürülmüş dizide önce hangi yarı sıralı ona bak: [33. Search in Rotated Sorted Array](33_SearchInRotatedSortedArray.ipynb)
 
 ## Ağaçlar: DFS ve BFS
 
@@ -130,7 +131,7 @@ n yaklaşık 10^5 ise O(n^2) büyük ihtimalle süreyi aşar.
 - **Sliding Window:** [1876](1876_SubstringsOfSizeThreeWithDistinctCharacters.ipynb), [643](643_MaximumAverageSubarrayI.ipynb), [1984](1984_MinimumDifferenceBetweenHighestAndLowestOfKScores.ipynb), [2379](2379_MinimumRecolorsToGetKConsecutiveBlackBlocks.ipynb), [219](219_ContainsDuplicateII.ipynb), [3](3_LongestSubstringWithoutRepeatingCharacters.ipynb)
 - **Stack / Queue:** [682](682_BaseballGame.ipynb), [1614](1614_MaximumNestingDepthOfTheParentheses.ipynb), [1047](1047_RemoveAllAdjacentDuplicatesInString.ipynb), [844](844_BackspaceStringCompare.ipynb), [933](933_NumberOfRecentCalls.ipynb), [232](232_ImplementQueueUsingStacks.ipynb), [225](225_ImplementStackUsingQueues.ipynb), [496](496_NextGreaterElementI.ipynb), [739](739_DailyTemperatures.ipynb)
 - **Linked List:** [876](876_MiddleOfTheLinkedList.ipynb), [1290](1290_ConvertBinaryNumberInALinkedListToInteger.ipynb), [206](206_ReverseLinkedList.ipynb), [83](83_RemoveDuplicatesFromSortedList.ipynb), [203](203_RemoveLinkedListElements.ipynb), [141](141_LinkedListCycle.ipynb), [160](160_IntersectionOfTwoLinkedLists.ipynb), [234](234_PalindromeLinkedList.ipynb), [19](19_RemoveNthNodeFromEndOfList.ipynb)
-- **Binary Search:** [704](704_BinarySearch.ipynb), [374](374_GuessNumberHigherOrLower.ipynb), [278](278_FirstBadVersion.ipynb), [367](367_ValidPerfectSquare.ipynb), [441](441_ArrangingCoins.ipynb), [744](744_FindSmallestLetterGreaterThanTarget.ipynb), [1539](1539_KthMissingPositiveNumber.ipynb)
+- **Binary Search:** [704](704_BinarySearch.ipynb), [374](374_GuessNumberHigherOrLower.ipynb), [278](278_FirstBadVersion.ipynb), [367](367_ValidPerfectSquare.ipynb), [441](441_ArrangingCoins.ipynb), [744](744_FindSmallestLetterGreaterThanTarget.ipynb), [1539](1539_KthMissingPositiveNumber.ipynb), [33](33_SearchInRotatedSortedArray.ipynb)
 - **Binary Tree:** [104](104_MaximumDepthOfBinaryTree.ipynb), [226](226_InvertBinaryTree.ipynb), [100](100_SameTree.ipynb), [94](94_BinaryTreeInorderTraversal.ipynb), [700](700_SearchInABinarySearchTree.ipynb), [101](101_SymmetricTree.ipynb), [112](112_PathSum.ipynb), [637](637_AverageOfLevelsInBinaryTree.ipynb), [543](543_DiameterOfBinaryTree.ipynb), [110](110_BalancedBinaryTree.ipynb), [98](98_ValidateBinarySearchTree.ipynb)
 - **Math:** [412](412_FizzBuzz.ipynb), [1281](1281_SubtractTheProductAndSumOfDigitsOfAnInteger.ipynb), [258](258_AddDigits.ipynb), [326](326_PowerOfThree.ipynb), [263](263_UglyNumber.ipynb), [171](171_ExcelSheetColumnNumber.ipynb), [202](202_HappyNumber.ipynb)
 - **Bit Manipulation:** [136](136_SingleNumber.ipynb), [191](191_NumberOf1Bits.ipynb), [231](231_PowerOfTwo.ipynb), [461](461_HammingDistance.ipynb), [268](268_MissingNumber.ipynb)
@@ -248,3 +249,4 @@ n yaklaşık 10^5 ise O(n^2) büyük ihtimalle süreyi aşar.
 | [19. Remove Nth Node From End of List](19_RemoveNthNodeFromEndOfList.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | [739. Daily Temperatures](739_DailyTemperatures.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | [98. Validate Binary Search Tree](98_ValidateBinarySearchTree.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
+| [33. Search in Rotated Sorted Array](33_SearchInRotatedSortedArray.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
