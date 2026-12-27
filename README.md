@@ -2,7 +2,7 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **124** soru (113 Easy, 11 Medium)  
+Toplam: **125** soru (113 Easy, 12 Medium)  
 100 Easy hedefi: **100/100**
 
 Tekrar notları: [REVIEW.md](REVIEW.md)
@@ -17,7 +17,7 @@ Tekrar notları: [REVIEW.md](REVIEW.md)
 | Stack / Queue | 10 |
 | Linked List | 11 |
 | Binary Search | 9 |
-| Binary Tree | 10 |
+| Binary Tree | 11 |
 | Math | 8 |
 | Bit Manipulation | 5 |
 | Dynamic Programming | 7 |
@@ -47,6 +47,7 @@ Tekrar notları: [REVIEW.md](REVIEW.md)
 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | Linked List | [Python](83_RemoveDuplicatesFromSortedList.ipynb) | O(n) | O(1) |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Two Pointers | [Python](88_MergeSortedArray.ipynb) | O(m + n) | O(1) |
 | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy | Binary Tree | [Python](94_BinaryTreeInorderTraversal.ipynb) | O(n) | O(h) |
+| 98 | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | Binary Tree | [Python](98_ValidateBinarySearchTree.ipynb) | O(n) | O(h) |
 | 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | Binary Tree | [Python](100_SameTree.ipynb) | O(n) | O(h) |
 | 101 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Easy | Binary Tree | [Python](101_SymmetricTree.ipynb) | O(n) | O(h) |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Binary Tree | [Python](104_MaximumDepthOfBinaryTree.ipynb) | O(n) | O(h) |

@@ -72,6 +72,7 @@
 - Önce `if not root` durumunu yaz.
 - Fonksiyonun ne döndürdüğü ile cevabın aynı olmadığı sorulara dikkat: [543. Diameter of Binary Tree](543_DiameterOfBinaryTree.ipynb), [110. Balanced Binary Tree](110_BalancedBinaryTree.ipynb)
 - BST'de inorder sıralı çıkar: [94. Binary Tree Inorder Traversal](94_BinaryTreeInorderTraversal.ipynb)
+- BST kontrolünde sadece çocuklara bakma, aralığı aşağı taşı: [98. Validate Binary Search Tree](98_ValidateBinarySearchTree.ipynb)
 
 ## Dynamic Programming
 
@@ -130,7 +131,7 @@ n yaklaşık 10^5 ise O(n^2) büyük ihtimalle süreyi aşar.
 - **Stack / Queue:** [682](682_BaseballGame.ipynb), [1614](1614_MaximumNestingDepthOfTheParentheses.ipynb), [1047](1047_RemoveAllAdjacentDuplicatesInString.ipynb), [844](844_BackspaceStringCompare.ipynb), [933](933_NumberOfRecentCalls.ipynb), [232](232_ImplementQueueUsingStacks.ipynb), [225](225_ImplementStackUsingQueues.ipynb), [496](496_NextGreaterElementI.ipynb), [739](739_DailyTemperatures.ipynb)
 - **Linked List:** [876](876_MiddleOfTheLinkedList.ipynb), [1290](1290_ConvertBinaryNumberInALinkedListToInteger.ipynb), [206](206_ReverseLinkedList.ipynb), [83](83_RemoveDuplicatesFromSortedList.ipynb), [203](203_RemoveLinkedListElements.ipynb), [141](141_LinkedListCycle.ipynb), [160](160_IntersectionOfTwoLinkedLists.ipynb), [234](234_PalindromeLinkedList.ipynb), [19](19_RemoveNthNodeFromEndOfList.ipynb)
 - **Binary Search:** [704](704_BinarySearch.ipynb), [374](374_GuessNumberHigherOrLower.ipynb), [278](278_FirstBadVersion.ipynb), [367](367_ValidPerfectSquare.ipynb), [441](441_ArrangingCoins.ipynb), [744](744_FindSmallestLetterGreaterThanTarget.ipynb), [1539](1539_KthMissingPositiveNumber.ipynb)
-- **Binary Tree:** [104](104_MaximumDepthOfBinaryTree.ipynb), [226](226_InvertBinaryTree.ipynb), [100](100_SameTree.ipynb), [94](94_BinaryTreeInorderTraversal.ipynb), [700](700_SearchInABinarySearchTree.ipynb), [101](101_SymmetricTree.ipynb), [112](112_PathSum.ipynb), [637](637_AverageOfLevelsInBinaryTree.ipynb), [543](543_DiameterOfBinaryTree.ipynb), [110](110_BalancedBinaryTree.ipynb)
+- **Binary Tree:** [104](104_MaximumDepthOfBinaryTree.ipynb), [226](226_InvertBinaryTree.ipynb), [100](100_SameTree.ipynb), [94](94_BinaryTreeInorderTraversal.ipynb), [700](700_SearchInABinarySearchTree.ipynb), [101](101_SymmetricTree.ipynb), [112](112_PathSum.ipynb), [637](637_AverageOfLevelsInBinaryTree.ipynb), [543](543_DiameterOfBinaryTree.ipynb), [110](110_BalancedBinaryTree.ipynb), [98](98_ValidateBinarySearchTree.ipynb)
 - **Math:** [412](412_FizzBuzz.ipynb), [1281](1281_SubtractTheProductAndSumOfDigitsOfAnInteger.ipynb), [258](258_AddDigits.ipynb), [326](326_PowerOfThree.ipynb), [263](263_UglyNumber.ipynb), [171](171_ExcelSheetColumnNumber.ipynb), [202](202_HappyNumber.ipynb)
 - **Bit Manipulation:** [136](136_SingleNumber.ipynb), [191](191_NumberOf1Bits.ipynb), [231](231_PowerOfTwo.ipynb), [461](461_HammingDistance.ipynb), [268](268_MissingNumber.ipynb)
 - **Dynamic Programming:** [509](509_FibonacciNumber.ipynb), [1137](1137_NThTribonacciNumber.ipynb), [70](70_ClimbingStairs.ipynb), [746](746_MinCostClimbingStairs.ipynb), [338](338_CountingBits.ipynb), [198](198_HouseRobber.ipynb)
@@ -246,3 +247,4 @@ n yaklaşık 10^5 ise O(n^2) büyük ihtimalle süreyi aşar.
 | [3. Longest Substring Without Repeating Characters](3_LongestSubstringWithoutRepeatingCharacters.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | [19. Remove Nth Node From End of List](19_RemoveNthNodeFromEndOfList.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | [739. Daily Temperatures](739_DailyTemperatures.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
+| [98. Validate Binary Search Tree](98_ValidateBinarySearchTree.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
