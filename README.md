@@ -2,7 +2,7 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **118** soru (113 Easy, 5 Medium)  
+Toplam: **119** soru (113 Easy, 6 Medium)  
 100 Easy hedefi: **100/100**
 
 Tekrar notları: [REVIEW.md](REVIEW.md)
@@ -11,7 +11,7 @@ Tekrar notları: [REVIEW.md](REVIEW.md)
 |----------|------|
 | Array | 19 |
 | String | 15 |
-| Hash Table | 12 |
+| Hash Table | 13 |
 | Two Pointers | 10 |
 | Sliding Window | 5 |
 | Stack / Queue | 9 |
@@ -35,6 +35,7 @@ Tekrar notları: [REVIEW.md](REVIEW.md)
 | 27 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Two Pointers | [Python](27_RemoveElement.ipynb) | O(n) | O(1) |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | String | [Python](28_FindTheIndexOfTheFirstOccurrenceInAString.ipynb) | O(n * m) | O(m) |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Binary Search | [Python](35_SearchInsertPosition.ipynb) | O(log n) | O(1) |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | Hash Table | [Python](49_GroupAnagrams.ipynb) | O(n * k) | O(n * k) |
 | 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | String | [Python](58_LengthOfLastWord.ipynb) | O(n) | O(n) |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array | [Python](66_PlusOne.ipynb) | O(n) | O(n) |
 | 67 | [Add Binary](https://leetcode.com/problems/add-binary/) | Easy | String | [Python](67_AddBinary.ipynb) | O(max(n, m)) | O(max(n, m)) |

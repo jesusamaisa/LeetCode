@@ -140,10 +140,10 @@
 
 # 10 Medium
 
-1/10
+2/10
 
 - [x] 238 Product of Array Except Self
-- [ ] 49 Group Anagrams
+- [x] 49 Group Anagrams
 - [ ] 198 House Robber
 - [ ] 11 Container With Most Water
 - [ ] 3 Longest Substring Without Repeating Characters
