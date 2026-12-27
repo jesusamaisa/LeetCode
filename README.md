@@ -2,7 +2,7 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **121** soru (113 Easy, 8 Medium)  
+Toplam: **122** soru (113 Easy, 9 Medium)  
 100 Easy hedefi: **100/100**
 
 Tekrar notları: [REVIEW.md](REVIEW.md)
@@ -13,7 +13,7 @@ Tekrar notları: [REVIEW.md](REVIEW.md)
 | String | 15 |
 | Hash Table | 13 |
 | Two Pointers | 11 |
-| Sliding Window | 5 |
+| Sliding Window | 6 |
 | Stack / Queue | 9 |
 | Linked List | 10 |
 | Binary Search | 9 |
@@ -26,6 +26,7 @@ Tekrar notları: [REVIEW.md](REVIEW.md)
 |----|---------|------------|-------|----------|------|-------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash Table | [Python](1_TwoSum.ipynb) | O(n) | O(n) |
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | Linked List | [Python](2_AddTwoNumbers.ipynb) | O(max(n, m)) | O(max(n, m)) |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding Window | [Python](3_LongestSubstringWithoutRepeatingCharacters.ipynb) | O(n) | O(k) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | [Python](9_Palindrome%20Number.ipynb) | O(log n) | O(log n) |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two Pointers | [Python](11_ContainerWithMostWater.ipynb) | O(n) | O(1) |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table | [Python](13_RomanToInteger.ipynb) | O(n) | O(1) |

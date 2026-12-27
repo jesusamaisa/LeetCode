@@ -35,6 +35,7 @@
 
 - "Ardışık" ve "k uzunluğunda" kelimeleri geçiyorsa ilk buna bak.
 - Yeni geleni ekle, çıkanı düş. Pencereyi baştan hesaplama.
+- Boyu sabit değilse sağı ilerlet, şart bozulunca solu çek: [3. Longest Substring Without Repeating Characters](3_LongestSubstringWithoutRepeatingCharacters.ipynb)
 - Sorular: [643. Maximum Average Subarray I](643_MaximumAverageSubarrayI.ipynb), [2379. Minimum Recolors to Get K Consecutive Black Blocks](2379_MinimumRecolorsToGetKConsecutiveBlackBlocks.ipynb), [219. Contains Duplicate II](219_ContainsDuplicateII.ipynb)
 
 ## Stack / Queue
@@ -124,7 +125,7 @@ n yaklaşık 10^5 ise O(n^2) büyük ihtimalle süreyi aşar.
 - **String:** [709](709_ToLowerCase.ipynb), [1108](1108_DefangingAnIPAddress.ipynb), [1678](1678_GoalParserInterpretation.ipynb), [1221](1221_SplitAStringInBalancedStrings.ipynb), [1768](1768_MergeStringsAlternately.ipynb), [434](434_NumberOfSegmentsInAString.ipynb), [520](520_DetectCapital.ipynb), [557](557_ReverseWordsInAStringIII.ipynb), [796](796_RotateString.ipynb), [28](28_FindTheIndexOfTheFirstOccurrenceInAString.ipynb), [415](415_AddStrings.ipynb), [459](459_RepeatedSubstringPattern.ipynb)
 - **Hash Table:** [217](217_ContainsDuplicate.ipynb), [771](771_JewelsAndStones.ipynb), [242](242_ValidAnagram.ipynb), [383](383_RansomNote.ipynb), [387](387_FirstUniqueCharacterInAString.ipynb), [349](349_IntersectionOfTwoArrays.ipynb), [1207](1207_UniqueNumberOfOccurrences.ipynb), [205](205_IsomorphicStrings.ipynb), [290](290_WordPattern.ipynb), [409](409_LongestPalindrome.ipynb), [49](49_GroupAnagrams.ipynb)
 - **Two Pointers:** [344](344_ReverseString.ipynb), [125](125_ValidPalindrome.ipynb), [283](283_MoveZeroes.ipynb), [392](392_IsSubsequence.ipynb), [345](345_ReverseVowelsOfAString.ipynb), [977](977_SquaresOfASortedArray.ipynb), [88](88_MergeSortedArray.ipynb), [680](680_ValidPalindromeII.ipynb), [11](11_ContainerWithMostWater.ipynb)
-- **Sliding Window:** [1876](1876_SubstringsOfSizeThreeWithDistinctCharacters.ipynb), [643](643_MaximumAverageSubarrayI.ipynb), [1984](1984_MinimumDifferenceBetweenHighestAndLowestOfKScores.ipynb), [2379](2379_MinimumRecolorsToGetKConsecutiveBlackBlocks.ipynb), [219](219_ContainsDuplicateII.ipynb)
+- **Sliding Window:** [1876](1876_SubstringsOfSizeThreeWithDistinctCharacters.ipynb), [643](643_MaximumAverageSubarrayI.ipynb), [1984](1984_MinimumDifferenceBetweenHighestAndLowestOfKScores.ipynb), [2379](2379_MinimumRecolorsToGetKConsecutiveBlackBlocks.ipynb), [219](219_ContainsDuplicateII.ipynb), [3](3_LongestSubstringWithoutRepeatingCharacters.ipynb)
 - **Stack / Queue:** [682](682_BaseballGame.ipynb), [1614](1614_MaximumNestingDepthOfTheParentheses.ipynb), [1047](1047_RemoveAllAdjacentDuplicatesInString.ipynb), [844](844_BackspaceStringCompare.ipynb), [933](933_NumberOfRecentCalls.ipynb), [232](232_ImplementQueueUsingStacks.ipynb), [225](225_ImplementStackUsingQueues.ipynb), [496](496_NextGreaterElementI.ipynb)
 - **Linked List:** [876](876_MiddleOfTheLinkedList.ipynb), [1290](1290_ConvertBinaryNumberInALinkedListToInteger.ipynb), [206](206_ReverseLinkedList.ipynb), [83](83_RemoveDuplicatesFromSortedList.ipynb), [203](203_RemoveLinkedListElements.ipynb), [141](141_LinkedListCycle.ipynb), [160](160_IntersectionOfTwoLinkedLists.ipynb), [234](234_PalindromeLinkedList.ipynb)
 - **Binary Search:** [704](704_BinarySearch.ipynb), [374](374_GuessNumberHigherOrLower.ipynb), [278](278_FirstBadVersion.ipynb), [367](367_ValidPerfectSquare.ipynb), [441](441_ArrangingCoins.ipynb), [744](744_FindSmallestLetterGreaterThanTarget.ipynb), [1539](1539_KthMissingPositiveNumber.ipynb)
@@ -241,3 +242,4 @@ n yaklaşık 10^5 ise O(n^2) büyük ihtimalle süreyi aşar.
 | [49. Group Anagrams](49_GroupAnagrams.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | [198. House Robber](198_HouseRobber.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | [11. Container With Most Water](11_ContainerWithMostWater.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
+| [3. Longest Substring Without Repeating Characters](3_LongestSubstringWithoutRepeatingCharacters.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |

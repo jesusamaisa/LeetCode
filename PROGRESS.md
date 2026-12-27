@@ -140,13 +140,13 @@
 
 # 10 Medium
 
-4/10
+5/10
 
 - [x] 238 Product of Array Except Self
 - [x] 49 Group Anagrams
 - [x] 198 House Robber
 - [x] 11 Container With Most Water
-- [ ] 3 Longest Substring Without Repeating Characters
+- [x] 3 Longest Substring Without Repeating Characters
 - [ ] 19 Remove Nth Node From End of List
 - [ ] 739 Daily Temperatures
 - [ ] 98 Validate Binary Search Tree
