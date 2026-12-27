@@ -2,7 +2,7 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **123** soru (113 Easy, 10 Medium)  
+Toplam: **124** soru (113 Easy, 11 Medium)  
 100 Easy hedefi: **100/100**
 
 Tekrar notları: [REVIEW.md](REVIEW.md)
@@ -14,7 +14,7 @@ Tekrar notları: [REVIEW.md](REVIEW.md)
 | Hash Table | 13 |
 | Two Pointers | 11 |
 | Sliding Window | 6 |
-| Stack / Queue | 9 |
+| Stack / Queue | 10 |
 | Linked List | 11 |
 | Binary Search | 9 |
 | Binary Tree | 10 |
@@ -116,6 +116,7 @@ Tekrar notları: [REVIEW.md](REVIEW.md)
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Binary Search | [Python](704_BinarySearch.ipynb) | O(log n) | O(1) |
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | String | [Python](709_ToLowerCase.ipynb) | O(n) | O(n) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array | [Python](724_FindPivotIndex.ipynb) | O(n) | O(1) |
+| 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | Stack / Queue | [Python](739_DailyTemperatures.ipynb) | O(n) | O(n) |
 | 744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Easy | Binary Search | [Python](744_FindSmallestLetterGreaterThanTarget.ipynb) | O(log n) | O(1) |
 | 746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy | Dynamic Programming | [Python](746_MinCostClimbingStairs.ipynb) | O(n) | O(1) |
 | 771 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Easy | Hash Table | [Python](771_JewelsAndStones.ipynb) | O(j + s) | O(j) |

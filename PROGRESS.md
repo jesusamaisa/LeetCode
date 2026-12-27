@@ -140,7 +140,7 @@
 
 # 10 Medium
 
-6/10
+7/10
 
 - [x] 238 Product of Array Except Self
 - [x] 49 Group Anagrams
@@ -148,7 +148,7 @@
 - [x] 11 Container With Most Water
 - [x] 3 Longest Substring Without Repeating Characters
 - [x] 19 Remove Nth Node From End of List
-- [ ] 739 Daily Temperatures
+- [x] 739 Daily Temperatures
 - [ ] 98 Validate Binary Search Tree
 - [ ] 33 Search in Rotated Sorted Array
 - [ ] 200 Number of Islands
