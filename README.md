@@ -2,7 +2,7 @@
 
 Python ile çözdüğüm LeetCode soruları.
 
-Toplam: **122** soru (113 Easy, 9 Medium)  
+Toplam: **123** soru (113 Easy, 10 Medium)  
 100 Easy hedefi: **100/100**
 
 Tekrar notları: [REVIEW.md](REVIEW.md)
@@ -15,7 +15,7 @@ Tekrar notları: [REVIEW.md](REVIEW.md)
 | Two Pointers | 11 |
 | Sliding Window | 6 |
 | Stack / Queue | 9 |
-| Linked List | 10 |
+| Linked List | 11 |
 | Binary Search | 9 |
 | Binary Tree | 10 |
 | Math | 8 |
@@ -31,6 +31,7 @@ Tekrar notları: [REVIEW.md](REVIEW.md)
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two Pointers | [Python](11_ContainerWithMostWater.ipynb) | O(n) | O(1) |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table | [Python](13_RomanToInteger.ipynb) | O(n) | O(1) |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | String | [Python](14_LongestCommonPrefix.ipynb) | O(n * m) | O(m) |
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List | [Python](19_RemoveNthNodeFromEndOfList.ipynb) | O(n) | O(1) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | Stack / Queue | [Python](20_ValidParentheses.ipynb) | O(n) | O(n) |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | Linked List | [Python](21_MergeTwoSortedLists.ipynb) | O(n + m) | O(1) |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers | [Python](26_RemoveDuplicatesFromSortedArray.ipynb) | O(n) | O(1) |

@@ -49,6 +49,7 @@
 
 - `next`'i değiştirmeden önce sakla: [206. Reverse Linked List](206_ReverseLinkedList.ipynb)
 - Baştaki node silinebiliyorsa dummy kullan: [203. Remove Linked List Elements](203_RemoveLinkedListElements.ipynb)
+- Sondan n. node için iki pointer arasında n fark bırak: [19. Remove Nth Node From End of List](19_RemoveNthNodeFromEndOfList.ipynb)
 - Slow / fast döngüsünün koşulu `while fast and fast.next`.
 - Boş liste ve tek node'u dene.
 
@@ -127,7 +128,7 @@ n yaklaşık 10^5 ise O(n^2) büyük ihtimalle süreyi aşar.
 - **Two Pointers:** [344](344_ReverseString.ipynb), [125](125_ValidPalindrome.ipynb), [283](283_MoveZeroes.ipynb), [392](392_IsSubsequence.ipynb), [345](345_ReverseVowelsOfAString.ipynb), [977](977_SquaresOfASortedArray.ipynb), [88](88_MergeSortedArray.ipynb), [680](680_ValidPalindromeII.ipynb), [11](11_ContainerWithMostWater.ipynb)
 - **Sliding Window:** [1876](1876_SubstringsOfSizeThreeWithDistinctCharacters.ipynb), [643](643_MaximumAverageSubarrayI.ipynb), [1984](1984_MinimumDifferenceBetweenHighestAndLowestOfKScores.ipynb), [2379](2379_MinimumRecolorsToGetKConsecutiveBlackBlocks.ipynb), [219](219_ContainsDuplicateII.ipynb), [3](3_LongestSubstringWithoutRepeatingCharacters.ipynb)
 - **Stack / Queue:** [682](682_BaseballGame.ipynb), [1614](1614_MaximumNestingDepthOfTheParentheses.ipynb), [1047](1047_RemoveAllAdjacentDuplicatesInString.ipynb), [844](844_BackspaceStringCompare.ipynb), [933](933_NumberOfRecentCalls.ipynb), [232](232_ImplementQueueUsingStacks.ipynb), [225](225_ImplementStackUsingQueues.ipynb), [496](496_NextGreaterElementI.ipynb)
-- **Linked List:** [876](876_MiddleOfTheLinkedList.ipynb), [1290](1290_ConvertBinaryNumberInALinkedListToInteger.ipynb), [206](206_ReverseLinkedList.ipynb), [83](83_RemoveDuplicatesFromSortedList.ipynb), [203](203_RemoveLinkedListElements.ipynb), [141](141_LinkedListCycle.ipynb), [160](160_IntersectionOfTwoLinkedLists.ipynb), [234](234_PalindromeLinkedList.ipynb)
+- **Linked List:** [876](876_MiddleOfTheLinkedList.ipynb), [1290](1290_ConvertBinaryNumberInALinkedListToInteger.ipynb), [206](206_ReverseLinkedList.ipynb), [83](83_RemoveDuplicatesFromSortedList.ipynb), [203](203_RemoveLinkedListElements.ipynb), [141](141_LinkedListCycle.ipynb), [160](160_IntersectionOfTwoLinkedLists.ipynb), [234](234_PalindromeLinkedList.ipynb), [19](19_RemoveNthNodeFromEndOfList.ipynb)
 - **Binary Search:** [704](704_BinarySearch.ipynb), [374](374_GuessNumberHigherOrLower.ipynb), [278](278_FirstBadVersion.ipynb), [367](367_ValidPerfectSquare.ipynb), [441](441_ArrangingCoins.ipynb), [744](744_FindSmallestLetterGreaterThanTarget.ipynb), [1539](1539_KthMissingPositiveNumber.ipynb)
 - **Binary Tree:** [104](104_MaximumDepthOfBinaryTree.ipynb), [226](226_InvertBinaryTree.ipynb), [100](100_SameTree.ipynb), [94](94_BinaryTreeInorderTraversal.ipynb), [700](700_SearchInABinarySearchTree.ipynb), [101](101_SymmetricTree.ipynb), [112](112_PathSum.ipynb), [637](637_AverageOfLevelsInBinaryTree.ipynb), [543](543_DiameterOfBinaryTree.ipynb), [110](110_BalancedBinaryTree.ipynb)
 - **Math:** [412](412_FizzBuzz.ipynb), [1281](1281_SubtractTheProductAndSumOfDigitsOfAnInteger.ipynb), [258](258_AddDigits.ipynb), [326](326_PowerOfThree.ipynb), [263](263_UglyNumber.ipynb), [171](171_ExcelSheetColumnNumber.ipynb), [202](202_HappyNumber.ipynb)
@@ -243,3 +244,4 @@ n yaklaşık 10^5 ise O(n^2) büyük ihtimalle süreyi aşar.
 | [198. House Robber](198_HouseRobber.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | [11. Container With Most Water](11_ContainerWithMostWater.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | [3. Longest Substring Without Repeating Characters](3_LongestSubstringWithoutRepeatingCharacters.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
+| [19. Remove Nth Node From End of List](19_RemoveNthNodeFromEndOfList.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
