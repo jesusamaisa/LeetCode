@@ -79,6 +79,8 @@
 
 Sırayla: [509. Fibonacci Number](509_FibonacciNumber.ipynb), [70. Climbing Stairs](70_ClimbingStairs.ipynb), [746. Min Cost Climbing Stairs](746_MinCostClimbingStairs.ipynb), [338. Counting Bits](338_CountingBits.ipynb)
 
+Al / alma seçimi varsa ikisinin büyüğü: [198. House Robber](198_HouseRobber.ipynb)
+
 ## Bit
 
 - `a ^ a = 0`, `a ^ 0 = a`
@@ -128,7 +130,7 @@ n yaklaşık 10^5 ise O(n^2) büyük ihtimalle süreyi aşar.
 - **Binary Tree:** [104](104_MaximumDepthOfBinaryTree.ipynb), [226](226_InvertBinaryTree.ipynb), [100](100_SameTree.ipynb), [94](94_BinaryTreeInorderTraversal.ipynb), [700](700_SearchInABinarySearchTree.ipynb), [101](101_SymmetricTree.ipynb), [112](112_PathSum.ipynb), [637](637_AverageOfLevelsInBinaryTree.ipynb), [543](543_DiameterOfBinaryTree.ipynb), [110](110_BalancedBinaryTree.ipynb)
 - **Math:** [412](412_FizzBuzz.ipynb), [1281](1281_SubtractTheProductAndSumOfDigitsOfAnInteger.ipynb), [258](258_AddDigits.ipynb), [326](326_PowerOfThree.ipynb), [263](263_UglyNumber.ipynb), [171](171_ExcelSheetColumnNumber.ipynb), [202](202_HappyNumber.ipynb)
 - **Bit Manipulation:** [136](136_SingleNumber.ipynb), [191](191_NumberOf1Bits.ipynb), [231](231_PowerOfTwo.ipynb), [461](461_HammingDistance.ipynb), [268](268_MissingNumber.ipynb)
-- **Dynamic Programming:** [509](509_FibonacciNumber.ipynb), [1137](1137_NThTribonacciNumber.ipynb), [70](70_ClimbingStairs.ipynb), [746](746_MinCostClimbingStairs.ipynb), [338](338_CountingBits.ipynb)
+- **Dynamic Programming:** [509](509_FibonacciNumber.ipynb), [1137](1137_NThTribonacciNumber.ipynb), [70](70_ClimbingStairs.ipynb), [746](746_MinCostClimbingStairs.ipynb), [338](338_CountingBits.ipynb), [198](198_HouseRobber.ipynb)
 
 ## Tekrar Takibi
 
@@ -236,3 +238,4 @@ n yaklaşık 10^5 ise O(n^2) büyük ihtimalle süreyi aşar.
 | [338. Counting Bits](338_CountingBits.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | [238. Product of Array Except Self](238_ProductOfArrayExceptSelf.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
 | [49. Group Anagrams](49_GroupAnagrams.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
+| [198. House Robber](198_HouseRobber.ipynb) | ☐ | ☐ | ☐ | ☐ | ☐ |
